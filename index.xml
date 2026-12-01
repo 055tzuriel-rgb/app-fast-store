@@ -183,4 +183,14 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1795731934845.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="app_1796164464689">
+    <name>אנדרואיד אוטו</name>
+    <version>1.0.0</version>
+    <category>ניווט</category>
+    <description></description>
+    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1796164464689-1.0.0.apks</apk_url>
+    <apk_sha256>f409e41ebcaf6b0870392454b3eabc51ad6e6b6d5d0776b7d04bc7d6f0a189b5</apk_sha256>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796164464689.png</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
