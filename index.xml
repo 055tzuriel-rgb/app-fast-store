@@ -193,4 +193,14 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796164464689.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="app_1796164739456">
+    <name>רב קו להטעין לדוד הגבגבגבר!!!😎😎😎😎</name>
+    <version>1.0.0</version>
+    <category>ניווט</category>
+    <description></description>
+    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1796164739456-1.0.0.apks</apk_url>
+    <apk_sha256>10776c6f3b1c6bde720bbb6bf384e3dbef9fd8806f3c5fbd3bfa3b271d7064d0</apk_sha256>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796164739456.png</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
