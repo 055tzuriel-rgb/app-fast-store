@@ -203,4 +203,14 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796164739456.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="app_1796164904890">
+    <name>כאייל לכל טלפון בדיקה</name>
+    <version>1.0.0</version>
+    <category>כללי</category>
+    <description></description>
+    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1796164904890-1.0.0.apk</apk_url>
+    <apk_sha256>7d3811691da2086f51830e4dee091b2ad69d7cef1e262c5a6a1128445939951d</apk_sha256>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796164904890.png</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
