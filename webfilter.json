@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "version": 1796168266,
-  "updated_at": "2026-12-01T23:37:46Z",
-  "updated_by": "Pixel 7a",
+  "version": 1796191605,
+  "updated_at": "2026-12-02T06:06:45Z",
+  "updated_by": "base44",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
     "com.payboxapp"
@@ -1186,6 +1186,10 @@
   "no_images": [],
   "universal": {
     "play_meta": {
+      "com.bnhp.payments.paymentsapp": {
+        "name": "bit ביט",
+        "icon": "https://play-lh.googleusercontent.com/yLiYAO2BTwmHdMDaDaTXC_4OZlSTkCjAJ_FKwLi-mKH0kmMe9-5Z-i8V1OdtGRtkGDukrHGjOwbqpHYUhUM2qQ=s0-br30"
+      },
       "com.whatsapp": {
         "name": "WhatsApp Messenger",
         "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=s0-br30"
@@ -1196,6 +1200,7 @@
       }
     },
     "play_allowed": [
+      "com.bnhp.payments.paymentsapp",
       "com.whatsapp",
       "com.whatsapp.w4b"
     ],
@@ -1209,7 +1214,7 @@
   "open": [
     "com.payboxapp"
   ],
-  "sig": "ZByzyIpzwye5/fJxaLGGC7jJC7QWHHw0iRwI1lGTAz0HnBZ27TgsVaLGIQDveYjzIV7LAArBJVn9r0d7R5eyxQ==",
-  "sig2": "i4hRvaWwbY9jRhkcLq9Sa7B3ToW4igXQ0YBghM5AOZxiZKRmFOL4vYOX8Bw+oQhA4GjeDLytFAzKwlrwkvJfxQ==",
-  "sig_u": "XbPivuWlQOgzhjWyFy2OTit2VWt5aJKV3ItiNvMNLgiFRPtUevucVBYIuUTkdebpCIBbbrL7s2iO9+7HHbEYYw=="
+  "sig": "5FM8eJMJ2hDqUp+qwm0ro234ujieYe+MLlhJ82eYnIUtcD2OIKIne9Z1oQrJQAavojQ8kpkbTr92QCxz+ghcoQ==",
+  "sig2": "31maSKrIQsvyIUDMe40/bl5k2nD/QhL97bPiHBM6liiqLEtpInKi4ONF0fOaedMZHb5uN+5h39Pb6glkHPI8lg==",
+  "sig_u": "vKYcHOBdL8Ak25Zxjjwbxp0kDItiQ5B3NS4iNCPcbbuXbsIN63AtBplOADRhcXPNj4CHWl3LXKw3CmCLXTQiow=="
 }
