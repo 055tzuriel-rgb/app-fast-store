@@ -213,4 +213,14 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796164904890.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="com.bnhp.payments.paymentsapp">
+    <name>bit ביט</name>
+    <package>com.bnhp.payments.paymentsapp</package>
+    <source>play</source>
+    <version>play</version>
+    <category>פיננסי</category>
+    <description>bit - אפליקציה חדשנית להעברת כסף, מעבירים כסף בקלות ובמהירות לאנשי הקשר בטלפון.</description>
+    <icon_url>https://play-lh.googleusercontent.com/yLiYAO2BTwmHdMDaDaTXC_4OZlSTkCjAJ_FKwLi-mKH0kmMe9-5Z-i8V1OdtGRtkGDukrHGjOwbqpHYUhUM2qQ=s0-br30</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
