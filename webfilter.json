@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796202509,
-  "updated_at": "2026-12-02T09:08:29Z",
+  "version": 1796202719,
+  "updated_at": "2026-12-02T09:11:59Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -351,7 +351,6 @@
     "five.tf",
     "florin.tf",
     "fonts.googleapis.com",
-    "fonts.gstatic.com",
     "footprints-pa.googleapis.com",
     "footprints-pa.mtls.googleapis.com",
     "four.sc",
@@ -1014,7 +1013,6 @@
     "wikipedia.org",
     "wireless-village.org",
     "www.googleapis.com",
-    "www.gstatic.com",
     "x.bb",
     "x.ls",
     "x.nu",
@@ -2088,7 +2086,6 @@
         "five.tf",
         "florin.tf",
         "fonts.googleapis.com",
-        "fonts.gstatic.com",
         "footprints-pa.googleapis.com",
         "footprints-pa.mtls.googleapis.com",
         "four.sc",
@@ -2662,7 +2659,6 @@
         "wgrave.sc",
         "wikipedia.org",
         "www.googleapis.com",
-        "www.gstatic.com",
         "x.bb",
         "x.nu",
         "x.sc",
@@ -2890,13 +2886,25 @@
       ],
       "block": [
         "csi.gstatic.com",
+        "encrypted-tbn0.gstatic.com",
+        "fonts.gstatic.com",
         "googleapis.com",
         "gstatic.com",
         "gz.gstatic.com",
+        "gz0.googleusercontent.com",
         "lh3.googleusercontent.com",
         "maps.gstatic.com",
+        "rr1---sn-ajua89-5x.googlevideo.com",
+        "rr1---sn-u1ua85-5b.googlevideo.com",
+        "rr3---sn-u1ua85-5b.googlevideo.com",
+        "rr4---sn-ajua89-5x.googlevideo.com",
+        "rr4---sn-u1ua85-5b.googlevideo.com",
+        "rr4---sn-u1ua85-5i.googlevideo.com",
+        "rr5---sn-u1ua85-5i.googlevideo.com",
         "ssl.gstatic.com",
-        "storage.googleapis.com"
+        "storage.googleapis.com",
+        "www.google.com",
+        "www.gstatic.com"
       ],
       "doubt": [
         "0.se",
@@ -3164,7 +3172,6 @@
         "five.tf",
         "florin.tf",
         "fonts.googleapis.com",
-        "fonts.gstatic.com",
         "footprints-pa.googleapis.com",
         "footprints-pa.mtls.googleapis.com",
         "four.sc",
@@ -3542,7 +3549,6 @@
         "wgrave.sc",
         "wikipedia.org",
         "www.googleapis.com",
-        "www.gstatic.com",
         "x.bb",
         "x.nu",
         "x.sc",
@@ -3570,17 +3576,29 @@
         "zgarmaydi.ms"
       ],
       "manual": [
+        "encrypted-tbn0.gstatic.com",
         "exoplayer.dev",
+        "fonts.gstatic.com",
         "geller-pa.googleapis.com",
         "googleadservices.com",
         "googlesyndication.com",
+        "gz0.googleusercontent.com",
         "instantmessaging-pa.googleapis.com",
         "lh3.googleusercontent.com",
         "moshe.mihaeli",
-        "spotify.com"
+        "rr1---sn-ajua89-5x.googlevideo.com",
+        "rr1---sn-u1ua85-5b.googlevideo.com",
+        "rr3---sn-u1ua85-5b.googlevideo.com",
+        "rr4---sn-ajua89-5x.googlevideo.com",
+        "rr4---sn-u1ua85-5b.googlevideo.com",
+        "rr4---sn-u1ua85-5i.googlevideo.com",
+        "rr5---sn-u1ua85-5i.googlevideo.com",
+        "spotify.com",
+        "www.google.com",
+        "www.gstatic.com"
       ],
       "scanned_version": "26.34.04.965633971",
-      "updated_at": "2026-12-02T09:05:03Z"
+      "updated_at": "2026-12-02T09:11:56Z"
     }
   },
   "blur": {},
@@ -3656,7 +3674,7 @@
     "com.google.android.apps.maps",
     "com.payboxapp"
   ],
-  "sig": "Q+TNXOETXEtE1H4GxoTVxafvpqi2eMcO5XmbhGjDv50B9UusfKklCYof2qgbfpLaod+KQX+9NKirco6H+8sgxg==",
-  "sig2": "ryoOjSwnIiunU+YXE/VG7RJ1ag3WY1ZnzvZaDfCEj+VKmRVwTBQa4UVfYOID7fJX2/rMWovjbuw7rr5c9dKa0Q==",
-  "sig_u": "ZIrmQ3DkD8zCqQwCdzFg/+rizSRXsqA8JsyfqOSFxcSHWTcOps3uD8Lwp8qt7Xa6tRrLcgWBn80zpXxnUj9KAA=="
+  "sig": "KjM3wqNPEdfv0AceF0Lh7yNhECj2qmbzk7fOPh44oOqcDnrynQ70yQQvsnZcewB4TiVY8Of5Ce03YWqW0qUQ7Q==",
+  "sig2": "aJ6vqZF4AtS4jnNetSP37hXKeYfXIwa4A57FoCkcBrG7Pd58ldumBGS/VMtKSJLQBQoVeXcqx1gsR5jKcrN7Tw==",
+  "sig_u": "yyFrKIYqKGl3Bigpk0FA8oqSjEIUCrhE6dCJ5Ssd8zOCyCb5s1EWqvKWJ/9NgG4X3tWCMSYYoON59dOXRYNqTg=="
 }
