@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796202306,
-  "updated_at": "2026-12-02T09:05:06Z",
+  "version": 1796202509,
+  "updated_at": "2026-12-02T09:08:29Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -678,6 +678,7 @@
     "mobilemaps-pa.googleapis.com",
     "mobilemaps.googleapis.com",
     "modp.com",
+    "moshe.mihaeli",
     "mozilla.org",
     "mta.info",
     "multiply.tf",
@@ -2387,6 +2388,7 @@
         "mobilemaps-pa.googleapis.com",
         "mobilemaps.googleapis.com",
         "modp.com",
+        "moshe.mihaeli",
         "mozilla.org",
         "mta.info",
         "multiply.tf",
@@ -2690,6 +2692,7 @@
       "allow_only": [
         "exoplayer.dev",
         "g.co",
+        "geller-pa.googleapis.com",
         "goo.gl",
         "google.ad",
         "google.ae",
@@ -2881,6 +2884,8 @@
         "googlesyndication.com",
         "googleusercontent.com",
         "googlevideo.com",
+        "instantmessaging-pa.googleapis.com",
+        "moshe.mihaeli",
         "spotify.com"
       ],
       "block": [
@@ -2888,6 +2893,7 @@
         "googleapis.com",
         "gstatic.com",
         "gz.gstatic.com",
+        "lh3.googleusercontent.com",
         "maps.gstatic.com",
         "ssl.gstatic.com",
         "storage.googleapis.com"
@@ -3172,7 +3178,6 @@
         "gc-speechs3proto2-pa.sandbox.googleapis.com",
         "gcircumflex.sc",
         "gdotaccent.sc",
-        "geller-pa.googleapis.com",
         "geonavtiles.mtls.pa.googleapis.com",
         "geonavtiles.pa.googleapis.com",
         "ggpht.com",
@@ -3207,7 +3212,6 @@
         "infinitedata-pa.mtls.googleapis.com",
         "instantmessaging-autopush-asan-pa.mtls.sandbox.googleapis.com",
         "instantmessaging-autopush-rcs-pa.mtls.sandbox.googleapis.com",
-        "instantmessaging-pa.googleapis.com",
         "instantmessaging-pa.mtls.googleapis.com",
         "instantmessaging-preprod-rcs-ap-pa.mtls.sandbox.googleapis.com",
         "instantmessaging-preprod-rcs-eu-pa.mtls.sandbox.googleapis.com",
@@ -3567,8 +3571,12 @@
       ],
       "manual": [
         "exoplayer.dev",
+        "geller-pa.googleapis.com",
         "googleadservices.com",
         "googlesyndication.com",
+        "instantmessaging-pa.googleapis.com",
+        "lh3.googleusercontent.com",
+        "moshe.mihaeli",
         "spotify.com"
       ],
       "scanned_version": "26.34.04.965633971",
@@ -3648,7 +3656,7 @@
     "com.google.android.apps.maps",
     "com.payboxapp"
   ],
-  "sig": "1V3fmNOUzS+hIWbbOySIDjhMY8jWvWuEI+c01UmMxdUa+BO9NzgXe60W2Rqe4hz5X9P/mqywdftKlII7btAG+A==",
-  "sig2": "0Y4XuRyBIzxRhM9ql10DpiDNVt8TrQDOrIV59NuM63iN6eg/ucbyM43GBiqmfkozqpOHtPEsLaj0s3jYUIi3lQ==",
-  "sig_u": "fF9dJYWFaM8ogk1aUgcZmiyQrg55fgMhQJukaK7FXCUXSIew6avLzCAhD0RP5hQ/rSwiRDG7O7j9MZEpDwpMRA=="
+  "sig": "Q+TNXOETXEtE1H4GxoTVxafvpqi2eMcO5XmbhGjDv50B9UusfKklCYof2qgbfpLaod+KQX+9NKirco6H+8sgxg==",
+  "sig2": "ryoOjSwnIiunU+YXE/VG7RJ1ag3WY1ZnzvZaDfCEj+VKmRVwTBQa4UVfYOID7fJX2/rMWovjbuw7rr5c9dKa0Q==",
+  "sig_u": "ZIrmQ3DkD8zCqQwCdzFg/+rizSRXsqA8JsyfqOSFxcSHWTcOps3uD8Lwp8qt7Xa6tRrLcgWBn80zpXxnUj9KAA=="
 }
