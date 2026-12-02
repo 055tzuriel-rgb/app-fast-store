@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796200739,
-  "updated_at": "2026-12-02T08:38:59Z",
+  "version": 1796201025,
+  "updated_at": "2026-12-02T08:43:45Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -336,6 +336,7 @@
     "eth.sc",
     "exclam.sc",
     "exclamdown.sc",
+    "exoplayer.dev",
     "f.kg",
     "f.sc",
     "fabric.io",
@@ -562,9 +563,11 @@
     "google.vg",
     "google.vu",
     "google.ws",
+    "googleadservices.com",
     "googlecode.com",
     "googlemail.com",
     "googlesource.com",
+    "googlesyndication.com",
     "googleusercontent.com",
     "googlevideo.com",
     "gravecomb.sc",
@@ -825,6 +828,7 @@
     "space.tf",
     "spdx.org",
     "speechs3proto2-pa.googleapis.com",
+    "spotify.com",
     "staging-consentprimitivedataservice-pa.mtls.googleapis.com",
     "staging-footprints-pa.sandbox.googleapis.com",
     "staging-notifications-pa.sandbox.googleapis.com",
@@ -2073,6 +2077,7 @@
         "eta.sc",
         "etatonos.sc",
         "eth.sc",
+        "exoplayer.dev",
         "f.sc",
         "fblitho.com",
         "feedback-pa.googleapis.com",
@@ -2290,9 +2295,11 @@
         "google.vg",
         "google.vu",
         "google.ws",
+        "googleadservices.com",
         "googlecode.com",
         "googlemail.com",
         "googlesource.com",
+        "googlesyndication.com",
         "googleusercontent.com",
         "googlevideo.com",
         "gravecomb.sc",
@@ -2496,6 +2503,7 @@
         "space.tf",
         "spdx.org",
         "speechs3proto2-pa.googleapis.com",
+        "spotify.com",
         "staging-consentprimitivedataservice-pa.mtls.googleapis.com",
         "staging-footprints-pa.sandbox.googleapis.com",
         "staging-notifications-pa.sandbox.googleapis.com",
@@ -2680,6 +2688,7 @@
         "zgarmaydi.ms"
       ],
       "allow_only": [
+        "exoplayer.dev",
         "g.co",
         "goo.gl",
         "google.ad",
@@ -2865,22 +2874,21 @@
         "google.vg",
         "google.vu",
         "google.ws",
+        "googleadservices.com",
         "googlecode.com",
         "googlemail.com",
         "googlesource.com",
+        "googlesyndication.com",
         "googleusercontent.com",
-        "googlevideo.com"
+        "googlevideo.com",
+        "spotify.com"
       ],
       "block": [
         "csi.gstatic.com",
-        "exoplayer.dev",
-        "googleadservices.com",
         "googleapis.com",
-        "googlesyndication.com",
         "gstatic.com",
         "gz.gstatic.com",
         "maps.gstatic.com",
-        "spotify.com",
         "ssl.gstatic.com",
         "storage.googleapis.com"
       ],
@@ -3557,9 +3565,14 @@
         "zeta.sc",
         "zgarmaydi.ms"
       ],
-      "manual": [],
+      "manual": [
+        "exoplayer.dev",
+        "googleadservices.com",
+        "googlesyndication.com",
+        "spotify.com"
+      ],
       "scanned_version": "26.34.04.965633971",
-      "updated_at": "2026-12-02T08:38:57Z"
+      "updated_at": "2026-12-02T08:43:42Z"
     }
   },
   "blur": {},
@@ -3637,7 +3650,7 @@
     "com.google.android.apps.maps",
     "com.payboxapp"
   ],
-  "sig": "Jt8i0E1bcDMQtO4+FXZ0s2hVnxnfKSaAtonTvDOzIY7OooyObsIiDQCLq9ottQMJWjnYQw0qMt6CDY15iVJMKw==",
-  "sig2": "3MLpFTaxu16DGPfDv6EULpU0KJf7TCO0HWasqhkJgl2t5a9cNvgn4CRuV1o75QwkC0AlRVib4yxLRywQDA8UBw==",
-  "sig_u": "ri6jrrPb2dfwgle4ewY/xXIfCN2dKNRZyYEyZkAeP412YrcvexSjsbOjiPZGQWBwwk89Fz032CtbaR95SPUY3A=="
+  "sig": "EIwRoSeHbb7zdkSbIQvprBei9XHqwihSQCqZyuaiKQ8gZWJqzYMiajMm/jjcq+34fjolYF2uH4f3H8AaCoBDcQ==",
+  "sig2": "wjSxxoJHcuWQBEUdleoOxvv7Df+vBOhVBSN8FjaaZWWo89argv/6l6t5tI9VSO1oiOD19gvmWGdGIFA3kvkQkg==",
+  "sig_u": "sTq455fuGcEoDMWuMTg/KXEcS40MAhFb2yYctmq55H8dx/FsHNilsNR7ZGg4ZUH+Roh0ntFWMt6Ihz5f5n4RxA=="
 }
