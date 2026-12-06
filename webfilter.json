@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796599151,
-  "updated_at": "2026-12-06T23:19:11Z",
+  "version": 1796599363,
+  "updated_at": "2026-12-06T23:22:43Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -4120,6 +4120,7 @@
         "wazestg.com"
       ],
       "block": [
+        "accounts.google.com",
         "crashlytics.com",
         "gstatic.com",
         "n.qa"
@@ -4214,9 +4215,11 @@
         "z.ky",
         "z.mn"
       ],
-      "manual": [],
+      "manual": [
+        "accounts.google.com"
+      ],
       "scanned_version": "5.21.234.460",
-      "updated_at": "2026-12-06T23:19:08Z"
+      "updated_at": "2026-12-06T23:22:41Z"
     }
   },
   "blur": {},
@@ -4293,6 +4296,18 @@
         },
         "action": "block_tap",
         "label": "עבודה"
+      },
+      {
+        "id": "5ca23194",
+        "activity": "com.waze.MainActivity",
+        "match": {
+          "ids": [],
+          "texts": [
+            "תכנון נסיעה"
+          ]
+        },
+        "action": "block_tap",
+        "label": "תכנון נסיעה"
       }
     ]
   },
@@ -4336,7 +4351,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "WBzzOeEIHy/de7T+YAedjgzId5GkeHX4WnPKTMr6TfZYUhzYrRMu9HmEhTWTqspSmjTHlBuUpQY53zK9c12DmQ==",
-  "sig2": "2dwdaFPoOqw7Ld183C8iXAToi6K3NfiJeMfoXDnTGnI9Y10gj1y7cC08guW1VYCcLHCo161oJR05zMRl0l7kiw==",
-  "sig_u": "Gf+GzCc+6qpm7Oiled1UwZuGX4rt7ZjZ9ES+MRmFK2nUZqs/HFPZ95lpgC9S5XGNiwrl4pulz00glLH85X6qNw=="
+  "sig": "ZYLX1BPdbFGgyWuYFvSznW4XvfG3NSTlnBVAcgDTPQdghLWlFxypXf5Do8oYgWLZ1g02b4HyCDCwRNC21TGJUg==",
+  "sig2": "YLjUyw7pJElEFjVxjq52NyViZpSrNRZk8jMkf82AZFOsiSZoM9/KLtrvp94PaPEjpeDEHFOiBn4VsVyDQnpAwg==",
+  "sig_u": "xcdHVAwFKKc8U+83tQlk5xKbvJKVw7Su48adS4jOfB4ZyGaeh1RVaFzMYpCAKG/Dbd/4I1o80TxnqwJeS29QXA=="
 }
