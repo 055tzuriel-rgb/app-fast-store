@@ -285,4 +285,14 @@
     <icon_url>https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=s0-br30</icon_url>
     <updated>false</updated>
   </application>
+  <application id="com.yuval.neshama">
+    <name>Neshama - נשמה</name>
+    <package>com.yuval.neshama</package>
+    <source>play</source>
+    <version>play</version>
+    <category>יהדות</category>
+    <description>תהילים יומי, סידור ומסע רוחני</description>
+    <icon_url>https://play-lh.googleusercontent.com/2vL_hOyw4Z9tCSomgMOCEQiiKsW-r5AigAtS35XC-vPzVVptA9PPZF_RcS76ZIMeuHeeI4bwSWzqD_yb3Q8U=s0-br30</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
