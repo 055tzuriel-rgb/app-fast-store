@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796600058,
-  "updated_at": "2026-12-06T23:34:18Z",
+  "version": 1796600156,
+  "updated_at": "2026-12-06T23:35:56Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -4558,7 +4558,7 @@
       ],
       "manual": [],
       "scanned_version": "6.20",
-      "updated_at": "2026-12-06T23:34:14Z"
+      "updated_at": "2026-12-06T23:35:54Z"
     }
   },
   "blur": {},
@@ -4601,6 +4601,30 @@
         },
         "action": "block_tap",
         "label": "מידע ותמיכה"
+      },
+      {
+        "id": "2a837fa6",
+        "activity": "com.payments.bitapp.base.activity.MainActivity",
+        "match": {
+          "ids": [],
+          "texts": [
+            "יצירת קשר"
+          ]
+        },
+        "action": "block_tap",
+        "label": "יצירת קשר"
+      },
+      {
+        "id": "9412e4be",
+        "activity": "com.payments.bitapp.base.activity.MainActivity",
+        "match": {
+          "ids": [],
+          "texts": [
+            "פנייה לתמיכה עם bot"
+          ]
+        },
+        "action": "block_tap",
+        "label": "פנייה לתמיכה עם bot"
       }
     ],
     "com.payboxapp": [
@@ -4731,7 +4755,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "wPzhlJzMQlG2hqUqV2b0x5JXWxssnlC9QmLm0ljFYeddRe6rQuSLsefnZUJcBh6NIZeEXzD1UWTKkpvPRUqFfg==",
-  "sig2": "KuBZf37cJxRjZYDbCqFMWBonWh1b1jkxIi0+FD+PRspp+P7eJMdCNDwWJ5pFihn5ZyPwpMVjnoZ2FCwFoJsrrA==",
-  "sig_u": "c/B50wpaoEaqKEtsVzxEdSGH1LpmiXB6sR6CXVcD3YU4jD1Iyi7VrbwdvoWJU7PWswR8sY7ka01rJ+aWLRPDpA=="
+  "sig": "LPz1ypkMocteUKQex6tSlcHRZAmkQgtUAxkLbe6T3UUh/2U4JNIG6nDOWShj8rnddIs+vgAjTr3b/n28sgVXHQ==",
+  "sig2": "pM2MgZ+it6Dk+1mgYr9BOwOvY+cHFHplZxRiia4F7KpiY6o1t0n6IRoOBHDrAJGR1c7jrGcbpbtfs7lNYMiHFQ==",
+  "sig_u": "7WozVBoTo52k3LZreRpVPMCmhVNvivDy4I9b3pRc0DMv1qxkRlzzKNk2a0unlDYJO4DxLI7IK0FJvK1GLDvhLg=="
 }
