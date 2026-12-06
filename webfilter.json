@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796595256,
-  "updated_at": "2026-12-06T22:14:16Z",
+  "version": 1796595275,
+  "updated_at": "2026-12-06T22:14:35Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -3985,20 +3985,6 @@
         },
         "action": "block_tap",
         "label": "About"
-      },
-      {
-        "id": "ea3bcfef",
-        "activity": "com.moovit.app.home.HomeActivity",
-        "match": {
-          "ids": [
-            "menu_spread_the_love"
-          ],
-          "texts": [
-            "Spread the Love"
-          ]
-        },
-        "action": "block_tap",
-        "label": "Spread the Love"
       }
     ]
   },
@@ -4041,7 +4027,7 @@
     "com.payboxapp",
     "com.tranzmate"
   ],
-  "sig": "TsM7tfoo8IRVf4DA0Au1M6V5elemrJ2pjNGSAJQHYaVdbg6MrGovde9g4JYqHBv28AvO3CKSCpMHe/GRDsYOYg==",
-  "sig2": "n394fjcCi20wUa1Yjevfxv5X2zkQiBb9BtFyrGWOKKoSs4UaVpm/DelA148i1fvQdROo0PDUoSy3lMfJ9yMAuw==",
-  "sig_u": "IGssxlRvNK3XP6c2d8XCKJ6qi36rqL2ep+zUObsjKOpoFUxVrJF65zLLxbRt0nmZmbuVRMMFpz/cm+oKuM/94w=="
+  "sig": "4QC4J1UYSbJ/o8RyapsGFlAmQ3PokGDrS/Riw++ffYHNRe45eOtXZhoAJS8QbXldhm6DNoVdoryQeQ55jel2Bw==",
+  "sig2": "6msKq89n1kzy9rbNz1BkE/ns5Su1xGNAp5ebzvrlwGfLnJ4rLEVFAygyTK4LngMT9wt1Uwmumus2Odp1r4lMuw==",
+  "sig_u": "ANYHYeP4EyjENJ8muM+FRVMyIk5oTAd1r6ji4AwwS+XoLGkOUritjVIDxlJSuvuKe01/3YrSZW7bUS/1Ug6tuw=="
 }
