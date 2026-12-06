@@ -255,4 +255,14 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/com.google.android.material_material.version3.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="app_1796554345547">
+    <name>מאוחדת</name>
+    <version>1.0.0</version>
+    <category>בריאות</category>
+    <description></description>
+    <apk_url>https://base44.app/api/apps/69faefef15ee1efbb12a6fa8/files/mp/public/69faefef15ee1efbb12a6fa8/e24952d219571b34cd3262a0097e07e0__513_apkcube.apks</apk_url>
+    <apk_sha256>414a80e09f490c4c3d919ac539271a6c9b29abc049c8237c505ada542ecd63bd</apk_sha256>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796554345547.png</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
