@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796595283,
-  "updated_at": "2026-12-06T22:14:43Z",
+  "version": 1796598737,
+  "updated_at": "2026-12-06T23:12:17Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -4011,7 +4011,7 @@
     "com.payboxapp",
     "com.tranzmate"
   ],
-  "sig": "eQ//Ez/eCAv4rLtggmqGiox28ZKOpMS4ZYfHrwqWyiZT+A6CKbSxKAE9UXRGJTV9lSaXHy4TAIABSRUFiGgZMg==",
-  "sig2": "CL2QhhwmyVNS9ZD1G5jRA8SSPkIU5Os6aYfYAUSqu7gnIvDR3VRcv9Ll2BM07pj0nnjk88JZto/sGdvY66yY4w==",
-  "sig_u": "btBN/LJb5Ob5B2STx+dhXCET7XbuCZGxY4AZCE9to6fo5eoZ2KGXG3T1fyyo8EBHFWBV/uUHfd4hl31xHK0OOg=="
+  "sig": "/uebkUtU1KQmdBaaVB8QylngNO2prJ4uM+H4DrwFyLfIE1byE9gzYiYb42vfVsEJk2M9huls0yiQJvqvu++skg==",
+  "sig2": "wOAmYbAuUOFVNUdTVhMXKUq5boE600Rvm9fsoRUN3expH/Jz4mpKV1Ck90khvEHxl9M9KxvMApnihKRF7fn9NQ==",
+  "sig_u": "PUiyWJIL9pF95EsOzHxeWmA+StdeNQGp7X+8YXLufLIgkg68wF4ogBuxGbTvrwfholoQODMBDEh0FSKJwolDIw=="
 }
