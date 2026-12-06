@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796598850,
-  "updated_at": "2026-12-06T23:14:10Z",
+  "version": 1796599139,
+  "updated_at": "2026-12-06T23:18:59Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -3986,6 +3986,32 @@
         "action": "block_tap",
         "label": "Spread the Love"
       }
+    ],
+    "com.waze": [
+      {
+        "id": "99647669",
+        "activity": "com.waze.MainActivity",
+        "match": {
+          "ids": [],
+          "texts": [
+            "תמיכה ומשוב"
+          ]
+        },
+        "action": "block_tap",
+        "label": "תמיכה ומשוב"
+      },
+      {
+        "id": "0431a5dd",
+        "activity": "com.waze.MainActivity",
+        "match": {
+          "ids": [],
+          "texts": [
+            "עבודה"
+          ]
+        },
+        "action": "block_tap",
+        "label": "עבודה"
+      }
     ]
   },
   "blocked_apps": [],
@@ -4027,7 +4053,7 @@
     "com.payboxapp",
     "com.tranzmate"
   ],
-  "sig": "8Q0rzbYtt9Ojs2umeING6C9hC9T8SrzakcODeWW0kuP+5Kz12rmgo3Apmy8WnKN6qvwMdrrbA7qpPcJSYINwxA==",
-  "sig2": "iJlrADKmSxA6wFW7KNUsfJRXh8omsSSx+i3B7bUA3KR6DnyYmMTfiZaZC5zmSrj+GiPxbFK9d1G8mAtjoGNCdw==",
-  "sig_u": "gXJh8v0phcyp1MAFqN29VyILAnqqrqYi+NJQvGqFxOanhmpquP+qTLbtp9o0pk09/J4uSX6FP4RNcH0SfrWnoA=="
+  "sig": "GWO2FQIcsuOGPqi6fxGYhe/nHK7NrY/JCXJy5fWs/okLPHGEV6OiFB2trmKgKBJ38CFiItmBH5/1LLKxuUdMkA==",
+  "sig2": "XQNIN49cCzRpizlNW2bONIdCOH8/6QYKM3Qai3+jpDmwdaTL0IHbVJyrSIHhlHWIBBbdRJwempMR8XVHo2dYTQ==",
+  "sig_u": "p0Twrado1/QjrkdOwBqAbuk5tSJnIvze3cxFJ7MFprwElLti9ttUkd8V3NxfS0CqZL40nUjnxzHV9LyhCeqbEg=="
 }
