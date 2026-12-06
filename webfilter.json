@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796595134,
-  "updated_at": "2026-12-06T22:12:14Z",
+  "version": 1796595226,
+  "updated_at": "2026-12-06T22:13:46Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -3970,6 +3970,48 @@
         "action": "block",
         "label": "WebActivity"
       }
+    ],
+    "com.tranzmate": [
+      {
+        "id": "a30c96a7",
+        "activity": "com.moovit.app.home.HomeActivity",
+        "match": {
+          "ids": [
+            "menu_about"
+          ],
+          "texts": [
+            "About"
+          ]
+        },
+        "action": "block_tap",
+        "label": "About"
+      },
+      {
+        "id": "fcb564fd",
+        "activity": "com.moovit.app.home.HomeActivity",
+        "match": {
+          "ids": [],
+          "texts": [
+            "Directions"
+          ]
+        },
+        "action": "block_tap",
+        "label": "Directions"
+      },
+      {
+        "id": "ea3bcfef",
+        "activity": "com.moovit.app.home.HomeActivity",
+        "match": {
+          "ids": [
+            "menu_spread_the_love"
+          ],
+          "texts": [
+            "Spread the Love"
+          ]
+        },
+        "action": "block_tap",
+        "label": "Spread the Love"
+      }
     ]
   },
   "blocked_apps": [],
@@ -4011,7 +4053,7 @@
     "com.payboxapp",
     "com.tranzmate"
   ],
-  "sig": "QCeSF5mqYl4kAvyCXStoA3vlj+CHdvsNXY0zE/v6YyY7TnHThzto1DvhvvRsExlre30DfYNRFLr1pih9u+vxgg==",
-  "sig2": "UZI1v6+vV/TxUrqQ1j+DzAJag/KgPQovF4l7H/iFL79PpVl4qpBlmG/oDiDfHu39VjiD4DqWB5oRynKi3sp6nA==",
-  "sig_u": "BSCMjXsPDJY7BhVdeP3wLMjc6OPvuP6VKm5rOyjSh2caKc7ppO2nEQLmdlwD/mqhbnpgqVqzpJQErPwS+vUf5A=="
+  "sig": "/eF5nAp1vlb1Kpg2H18YsnE5cqJHEu+AfolE5qKqdkbmtk2tsAm3fI5OVkw0zbUmvQ2M1EuX04XDzuyK6Ik1ZQ==",
+  "sig2": "F94cd3yqE0wunxutmadGuTf3y+7Pg8PSZKLSWJQqzpx6NTfDyXYCyw6EkMf9TwTf77bofzCxEX2PPghm38838g==",
+  "sig_u": "gFQ0wz61psPheAJ4vYb/eqBcqHZIVPtockglY7ToYUcfUfSRBeOBSE93ZGC0OsPeecBAIxNWVEBcQBfQJUiNzw=="
 }
