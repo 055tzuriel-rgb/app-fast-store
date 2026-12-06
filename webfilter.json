@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796595275,
-  "updated_at": "2026-12-06T22:14:35Z",
+  "version": 1796595283,
+  "updated_at": "2026-12-06T22:14:43Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -3970,22 +3970,6 @@
         "action": "block",
         "label": "WebActivity"
       }
-    ],
-    "com.tranzmate": [
-      {
-        "id": "a30c96a7",
-        "activity": "com.moovit.app.home.HomeActivity",
-        "match": {
-          "ids": [
-            "menu_about"
-          ],
-          "texts": [
-            "About"
-          ]
-        },
-        "action": "block_tap",
-        "label": "About"
-      }
     ]
   },
   "blocked_apps": [],
@@ -4027,7 +4011,7 @@
     "com.payboxapp",
     "com.tranzmate"
   ],
-  "sig": "4QC4J1UYSbJ/o8RyapsGFlAmQ3PokGDrS/Riw++ffYHNRe45eOtXZhoAJS8QbXldhm6DNoVdoryQeQ55jel2Bw==",
-  "sig2": "6msKq89n1kzy9rbNz1BkE/ns5Su1xGNAp5ebzvrlwGfLnJ4rLEVFAygyTK4LngMT9wt1Uwmumus2Odp1r4lMuw==",
-  "sig_u": "ANYHYeP4EyjENJ8muM+FRVMyIk5oTAd1r6ji4AwwS+XoLGkOUritjVIDxlJSuvuKe01/3YrSZW7bUS/1Ug6tuw=="
+  "sig": "eQ//Ez/eCAv4rLtggmqGiox28ZKOpMS4ZYfHrwqWyiZT+A6CKbSxKAE9UXRGJTV9lSaXHy4TAIABSRUFiGgZMg==",
+  "sig2": "CL2QhhwmyVNS9ZD1G5jRA8SSPkIU5Os6aYfYAUSqu7gnIvDR3VRcv9Ll2BM07pj0nnjk88JZto/sGdvY66yY4w==",
+  "sig_u": "btBN/LJb5Ob5B2STx+dhXCET7XbuCZGxY4AZCE9to6fo5eoZ2KGXG3T1fyyo8EBHFWBV/uUHfd4hl31xHK0OOg=="
 }
