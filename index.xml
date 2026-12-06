@@ -234,4 +234,14 @@
     <icon_url>https://play-lh.googleusercontent.com/XRZlkSAPDTjrqZ4KxaTjkRBNP7QTJOId0-eM2Nox7Z8pIVm4e_dsyIHu_h9KrzKNLVeFPoqu-9v1RgDwUHFAOw=s0-br30</icon_url>
     <updated>false</updated>
   </application>
+  <application id="app_1796553755819">
+    <name>לאומית</name>
+    <version>1.0.0</version>
+    <category>ניווט</category>
+    <description></description>
+    <apk_url>https://base44.app/api/apps/69faefef15ee1efbb12a6fa8/files/mp/public/69faefef15ee1efbb12a6fa8/a03b55665c1828512b257155b6acaeca_Leumit_9123_apkcube.apks</apk_url>
+    <apk_sha256>3cdbe93ab2aceacae7c1597ffd1b8eb79e178be582b3de237b48e4886dcc6ba9</apk_sha256>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796553755819.png</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
