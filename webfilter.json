@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796600566,
-  "updated_at": "2026-12-06T23:42:46Z",
+  "version": 1796600569,
+  "updated_at": "2026-12-06T23:42:49Z",
   "updated_by": "admin",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -4725,16 +4725,11 @@
       "com.ideomobile.hapoalim": {
         "name": "בנק הפועלים - ניהול החשבון",
         "icon": "https://play-lh.googleusercontent.com/XRZlkSAPDTjrqZ4KxaTjkRBNP7QTJOId0-eM2Nox7Z8pIVm4e_dsyIHu_h9KrzKNLVeFPoqu-9v1RgDwUHFAOw=s0-br30"
-      },
-      "com.whatsapp": {
-        "name": "WhatsApp Messenger",
-        "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=s0-br30"
       }
     },
     "play_allowed": [
       "com.bnhp.payments.paymentsapp",
-      "com.ideomobile.hapoalim",
-      "com.whatsapp"
+      "com.ideomobile.hapoalim"
     ],
     "browser_sites": [],
     "adblock": true,
@@ -4750,7 +4745,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "Gm2bgkmls70/VMWwOT2Pn/5Ft19F/kbgI4z6mLDq2IwQvMQxly4R/qX1zR6btVMxv+DFQwDTq2kS0cgiQhA4PQ==",
-  "sig2": "jQ+w0k14H31Q8Mnu8WlRpg5PYaMuTQx8E3ZwZZgYj1kbLCIL6BrGB9kst84EB+mGPb3N/f6ywiuR6SnwJ4VU1g==",
-  "sig_u": "FJVdqTLJkW2j1qtisOYIJXU/tmW7D/mhSXOZ1TAFrkcsCbgPS9cEMRVNUZIlQW2JYb3azkkKfdIZOkMwLa04Bg=="
+  "sig": "DduWXp4aYWpAoOZzR1ceCSc/GDNTExhe88Pg6wTYncczWFv09FjXZc2ZkSuKBVjROLAtnhSinJ49485yft9eOw==",
+  "sig2": "k5KIbXfu2dI9VlkpUgGCG2J2b3VLB6QkashgYBSWho76x0bk7sLitC+ZVaHuAXUG1bO20K0AJPUwM4tBpKIc0g==",
+  "sig_u": "2Yze9t3x7dNxE2GzZJiqJFXagsvrZLMh5hkhiXVEWd79oPBavAM6ca/yWt7psuEeVhsiAchs8BXZybJFplHQpw=="
 }
