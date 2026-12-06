@@ -275,4 +275,14 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796558029291.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="com.whatsapp">
+    <name>WhatsApp Messenger</name>
+    <package>com.whatsapp</package>
+    <source>play</source>
+    <version>play</version>
+    <category>כללי</category>
+    <description>פשוט. אישי. מאובטח.</description>
+    <icon_url>https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=s0-br30</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
