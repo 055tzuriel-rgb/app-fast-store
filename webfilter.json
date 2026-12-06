@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796598737,
-  "updated_at": "2026-12-06T23:12:17Z",
+  "version": 1796598800,
+  "updated_at": "2026-12-06T23:13:20Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -721,7 +721,6 @@
     "mobilemaps-pa.googleapis.com",
     "mobilemaps.googleapis.com",
     "modp.com",
-    "moovit.com",
     "moovit.me",
     "moovitapp.com",
     "moshe.mihaeli",
@@ -3765,7 +3764,6 @@
         "lyft.com",
         "maps.googleapis.com",
         "mediation.goog",
-        "moovit.com",
         "moovit.me",
         "moovitapp.com",
         "muving.app",
@@ -3809,6 +3807,7 @@
         "googleadservices.com",
         "googlesyndication.com",
         "googletagservices.com",
+        "moovit.com",
         "onelink.me",
         "vungle.com"
       ],
@@ -3903,7 +3902,6 @@
         "lyft.com",
         "maps.googleapis.com",
         "mediation.goog",
-        "moovit.com",
         "moovit.me",
         "muving.app",
         "n.ba",
@@ -3932,9 +3930,11 @@
         "xml.org",
         "zendesk.com"
       ],
-      "manual": [],
+      "manual": [
+        "moovit.com"
+      ],
       "scanned_version": "5.205.0.1815",
-      "updated_at": "2026-12-06T19:54:28Z"
+      "updated_at": "2026-12-06T23:13:18Z"
     }
   },
   "blur": {},
@@ -3969,6 +3969,22 @@
         },
         "action": "block",
         "label": "WebActivity"
+      }
+    ],
+    "com.tranzmate": [
+      {
+        "id": "01f72616",
+        "activity": "com.moovit.app.home.HomeActivity",
+        "match": {
+          "ids": [
+            "menu_spread_the_love"
+          ],
+          "texts": [
+            "Spread the Love"
+          ]
+        },
+        "action": "block_tap",
+        "label": "Spread the Love"
       }
     ]
   },
@@ -4011,7 +4027,7 @@
     "com.payboxapp",
     "com.tranzmate"
   ],
-  "sig": "/uebkUtU1KQmdBaaVB8QylngNO2prJ4uM+H4DrwFyLfIE1byE9gzYiYb42vfVsEJk2M9huls0yiQJvqvu++skg==",
-  "sig2": "wOAmYbAuUOFVNUdTVhMXKUq5boE600Rvm9fsoRUN3expH/Jz4mpKV1Ck90khvEHxl9M9KxvMApnihKRF7fn9NQ==",
-  "sig_u": "PUiyWJIL9pF95EsOzHxeWmA+StdeNQGp7X+8YXLufLIgkg68wF4ogBuxGbTvrwfholoQODMBDEh0FSKJwolDIw=="
+  "sig": "1tq7Hi37d7c2wKooLIO95IQDrATSfFi0aja3HjJqVVJ45uztgVmV+A7do5VNjfkC98v/ENBw9cwLJwlhW/FNCw==",
+  "sig2": "zCQmGAXlhTE82FO2WbKEoueeugDYnX2ndSGmrfaPiXfMVWpJ0qJSdTZKfh8Hqjkw/mEAqII5sOqDd/u54H+Wzw==",
+  "sig_u": "NemxWIQC0r8CBqk448JewQyUK9QQuTqk7ftr5V/Yraq6EtKPVJ7L2tkZhnoui2qio8Rv3yw3nH0O6a3gONRDcA=="
 }
