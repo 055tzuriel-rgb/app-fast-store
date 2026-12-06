@@ -244,4 +244,15 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796553755819.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="com.google.android.material_material.version3">
+    <name>כללית</name>
+    <package>com.google.android.material_material.version3</package>
+    <version>1.0.0</version>
+    <category>בריאות</category>
+    <description></description>
+    <apk_url>https://base44.app/api/apps/69faefef15ee1efbb12a6fa8/files/mp/public/69faefef15ee1efbb12a6fa8/bc687d391c6c1e3b079f6095933f9b54__103232125_apkcube.bin</apk_url>
+    <apk_sha256>b6b2b51f3e964b80ccaf181d865018b01d455855c92cd96e71e9dc39809a137f</apk_sha256>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/com.google.android.material_material.version3.png</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
