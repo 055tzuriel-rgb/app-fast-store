@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "version": 1796594893,
-  "updated_at": "2026-12-06T22:08:13Z",
-  "updated_by": "admin",
+  "version": 1796595134,
+  "updated_at": "2026-12-06T22:12:14Z",
+  "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
     "com.payboxapp",
@@ -3970,48 +3970,6 @@
         "action": "block",
         "label": "WebActivity"
       }
-    ],
-    "com.tranzmate": [
-      {
-        "id": "f307241e",
-        "activity": "com.moovit.app.home.HomeActivity",
-        "match": {
-          "ids": [
-            "menu_spread_the_love"
-          ],
-          "texts": [
-            "Spread the Love"
-          ]
-        },
-        "action": "block_tap",
-        "label": "Spread the Love"
-      },
-      {
-        "id": "8d2a3a5f",
-        "activity": "com.moovit.app.home.HomeActivity",
-        "match": {
-          "ids": [],
-          "texts": [
-            "Directions"
-          ]
-        },
-        "action": "block_tap",
-        "label": "Directions"
-      },
-      {
-        "id": "8a8ff6b4",
-        "activity": "com.moovit.app.home.HomeActivity",
-        "match": {
-          "ids": [
-            "menu_about"
-          ],
-          "texts": [
-            "About"
-          ]
-        },
-        "action": "block_tap",
-        "label": "About"
-      }
     ]
   },
   "blocked_apps": [],
@@ -4053,7 +4011,7 @@
     "com.payboxapp",
     "com.tranzmate"
   ],
-  "sig": "jvsY3UB2sogO+RBD8A9iZVGffiu/x8BF+gRjbP2Eywmiz2cwWIDkmCmahBE5aPCGrLbgwRmUQfL1flhD1HIZpw==",
-  "sig2": "2uJcdFirrgBLa9ZSbzN+5i2b9HCW/yniNtZ4Dr0OcfFvuMBSGhJiarZXGv85xL1pyk9aZBFid1EUmh6hJkqg5w==",
-  "sig_u": "BjGeAjSSbm7Lvd5ejduhno0/1NcJnnkQNoNP4WcIi9vg+ZyTMZRSIE2UF89qxoqE35Et4H5ZackxqW6W6pOKdw=="
+  "sig": "QCeSF5mqYl4kAvyCXStoA3vlj+CHdvsNXY0zE/v6YyY7TnHThzto1DvhvvRsExlre30DfYNRFLr1pih9u+vxgg==",
+  "sig2": "UZI1v6+vV/TxUrqQ1j+DzAJag/KgPQovF4l7H/iFL79PpVl4qpBlmG/oDiDfHu39VjiD4DqWB5oRynKi3sp6nA==",
+  "sig_u": "BSCMjXsPDJY7BhVdeP3wLMjc6OPvuP6VKm5rOyjSh2caKc7ppO2nEQLmdlwD/mqhbnpgqVqzpJQErPwS+vUf5A=="
 }
