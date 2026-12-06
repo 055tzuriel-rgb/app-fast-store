@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796586118,
-  "updated_at": "2026-12-06T19:41:58Z",
+  "version": 1796586277,
+  "updated_at": "2026-12-06T19:44:37Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -3603,22 +3603,6 @@
   },
   "blur": {},
   "screens": {
-    "com.google.android.apps.maps": [
-      {
-        "id": "f9b597e4",
-        "activity": "com.google.android.maps.MapsActivity",
-        "match": {
-          "ids": [
-            "task_view_single"
-          ],
-          "texts": [
-            "כאייל"
-          ]
-        },
-        "action": "block_tap",
-        "label": "כאייל"
-      }
-    ],
     "com.payboxapp": [
       {
         "id": "fffe6a17",
@@ -3680,7 +3664,7 @@
     "com.google.android.apps.maps",
     "com.payboxapp"
   ],
-  "sig": "ovk8eRL2Rm0KT9CpxwwcHQp2CBP0yhYTrdMQcqtv0vhfcG25MV0oWYi2UhSVv2htZuLg8eo7XI9oIEUJDwX8lA==",
-  "sig2": "iMMdx6Om2VYcZP49M0phlF2WCYA9oqStPRAIV1Jt1RXtDBIDZxASxhSpDqlkSyZjmvnYU57X0+sbjjC84WouoQ==",
-  "sig_u": "zR2LtTCGDoYRjfPDvh+O/odKj+1O5KZZuNm1pF1mNbVIRbiUEEHcWxAhKvnucDKwWNsCVauBep3QktrWX+w5aA=="
+  "sig": "y83+Bx7CQXltX0IYhww3RJo5ajIAqUcebrEoc4T2CJBcIpjiR/3LH47//NcXI7ijKIPppgPJpVgwflEPis3Sxw==",
+  "sig2": "CGpxfg3qZ0Y2KYa0JqSTaRFo5TCBLRO7WxCz9rNRScpIyB/JmJmmosxHDQjaiKP0GmB3MsR234BVRz6e7ioWxw==",
+  "sig_u": "WQoidK5KyotxSbQjRX4lFN9BLadsQDaKiAdFABpUcO+2V2XBU/EoKL0Cm/02atI5vqdekdk4uSBE9FE2WdpkBQ=="
 }
