@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "version": 1796600156,
-  "updated_at": "2026-12-06T23:35:56Z",
-  "updated_by": "Pixel 7a",
+  "version": 1796600566,
+  "updated_at": "2026-12-06T23:42:46Z",
+  "updated_by": "admin",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
     "com.payboxapp",
@@ -4729,17 +4729,12 @@
       "com.whatsapp": {
         "name": "WhatsApp Messenger",
         "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=s0-br30"
-      },
-      "com.yuval.neshama": {
-        "name": "Neshama - נשמה",
-        "icon": "https://play-lh.googleusercontent.com/2vL_hOyw4Z9tCSomgMOCEQiiKsW-r5AigAtS35XC-vPzVVptA9PPZF_RcS76ZIMeuHeeI4bwSWzqD_yb3Q8U=s0-br30"
       }
     },
     "play_allowed": [
       "com.bnhp.payments.paymentsapp",
       "com.ideomobile.hapoalim",
-      "com.whatsapp",
-      "com.yuval.neshama"
+      "com.whatsapp"
     ],
     "browser_sites": [],
     "adblock": true,
@@ -4755,7 +4750,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "LPz1ypkMocteUKQex6tSlcHRZAmkQgtUAxkLbe6T3UUh/2U4JNIG6nDOWShj8rnddIs+vgAjTr3b/n28sgVXHQ==",
-  "sig2": "pM2MgZ+it6Dk+1mgYr9BOwOvY+cHFHplZxRiia4F7KpiY6o1t0n6IRoOBHDrAJGR1c7jrGcbpbtfs7lNYMiHFQ==",
-  "sig_u": "7WozVBoTo52k3LZreRpVPMCmhVNvivDy4I9b3pRc0DMv1qxkRlzzKNk2a0unlDYJO4DxLI7IK0FJvK1GLDvhLg=="
+  "sig": "Gm2bgkmls70/VMWwOT2Pn/5Ft19F/kbgI4z6mLDq2IwQvMQxly4R/qX1zR6btVMxv+DFQwDTq2kS0cgiQhA4PQ==",
+  "sig2": "jQ+w0k14H31Q8Mnu8WlRpg5PYaMuTQx8E3ZwZZgYj1kbLCIL6BrGB9kst84EB+mGPb3N/f6ywiuR6SnwJ4VU1g==",
+  "sig_u": "FJVdqTLJkW2j1qtisOYIJXU/tmW7D/mhSXOZ1TAFrkcsCbgPS9cEMRVNUZIlQW2JYb3azkkKfdIZOkMwLa04Bg=="
 }
