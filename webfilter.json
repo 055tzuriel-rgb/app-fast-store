@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "version": 1796202719,
-  "updated_at": "2026-12-02T09:11:59Z",
-  "updated_by": "Pixel 7a",
+  "version": 1796568960,
+  "updated_at": "2026-12-06T14:56:00Z",
+  "updated_by": "admin",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
     "com.payboxapp",
@@ -3648,10 +3648,6 @@
         "name": "בנק הפועלים - ניהול החשבון",
         "icon": "https://play-lh.googleusercontent.com/XRZlkSAPDTjrqZ4KxaTjkRBNP7QTJOId0-eM2Nox7Z8pIVm4e_dsyIHu_h9KrzKNLVeFPoqu-9v1RgDwUHFAOw=s0-br30"
       },
-      "com.whatsapp": {
-        "name": "WhatsApp Messenger",
-        "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=s0-br30"
-      },
       "com.whatsapp.w4b": {
         "name": "WhatsApp Business",
         "icon": "https://play-lh.googleusercontent.com/4LJ6f3U5wANt09KBlZ-F-YKooCQXTwHsa3vtTBFmsXWmNy-AdBEoHnWmyT0mGxh-1pQetlSoc9mIkRDJotQYbg=s0-br30"
@@ -3660,7 +3656,6 @@
     "play_allowed": [
       "com.bnhp.payments.paymentsapp",
       "com.ideomobile.hapoalim",
-      "com.whatsapp",
       "com.whatsapp.w4b"
     ],
     "browser_sites": [],
@@ -3674,7 +3669,7 @@
     "com.google.android.apps.maps",
     "com.payboxapp"
   ],
-  "sig": "KjM3wqNPEdfv0AceF0Lh7yNhECj2qmbzk7fOPh44oOqcDnrynQ70yQQvsnZcewB4TiVY8Of5Ce03YWqW0qUQ7Q==",
-  "sig2": "aJ6vqZF4AtS4jnNetSP37hXKeYfXIwa4A57FoCkcBrG7Pd58ldumBGS/VMtKSJLQBQoVeXcqx1gsR5jKcrN7Tw==",
-  "sig_u": "yyFrKIYqKGl3Bigpk0FA8oqSjEIUCrhE6dCJ5Ssd8zOCyCb5s1EWqvKWJ/9NgG4X3tWCMSYYoON59dOXRYNqTg=="
+  "sig": "4Rl/eUbv3AIeUgj+bOOhMUlSPuK48jPJy4SOV+KEpKDmBNQTjyYepygDr3a6+0QCGUuCPaZR9aZGs7gRREQ0+g==",
+  "sig2": "6dyUfuMqvCKbcFlXizUg9pE8zvxjaV6qL4CNskmJG6o/Qf1EbVH7++/Nslh8lAWoMI/Z3AeHFazmHD9ngxWpqQ==",
+  "sig_u": "uzBgMFRYdNOPm6gl7hRcnERWjgwzLbwIcvA4ZIqya+6YNaA2k05xe6mnhWR2XYEVbUlRBArI30N05r5Ud19gYw=="
 }
