@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796609951,
-  "updated_at": "2026-12-07T02:19:11Z",
+  "version": 1796609975,
+  "updated_at": "2026-12-07T02:19:35Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -4278,7 +4278,7 @@
         "accounts.google.com"
       ],
       "scanned_version": "5.21.234.460",
-      "updated_at": "2026-12-06T23:29:13Z"
+      "updated_at": "2026-12-07T02:19:34Z"
     },
     "com.bnhp.payments.paymentsapp": {
       "label": "bit ביט",
@@ -4719,7 +4719,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "M1V9AkAyYhSysQRGsoAiLHJr6/Heg/SUpkRbUgeN0jkEzxufka1NjKDsZWryS1hz7dFC5VFHG4T8DW26bKDS7g==",
-  "sig2": "1CitlWy9f5cdMka/ZZAFbalTaLAdoZEYDG+AYruZxUtvCpV7Pc340WWJIGOdfOz0hVk/6Ip7Qw+Sto58lj7gDQ==",
-  "sig_u": "/NObuyJaDo+Bv44KJpjMEnw3+Rhpz92xLArDAmO631Nj5pIe8fH3Ua4W/MB1ZzC2I9vMdC29G4nAGfkqaAnIfA=="
+  "sig": "cQJkVrY189AnxrzuMT6+H6ezBfRbUqb7ew10ivcII9fsfhbRArq6lXLwkOv1M5L7Cm/C9b8mQJdMdEJfg9A87Q==",
+  "sig2": "6s4/S1+JEffveoMu5/0sM+4L5Xc9EZ0cjLjXtLZHEhEACwQoqtfMJT99VptEB7D2Xe5iyKVuXvOFm2eVPEmI0w==",
+  "sig_u": "OjrKLjEHbzu8pf3NhnSWUmMTd2MGBWv9X+dhkMxM1al7K1RZ+J8Qh40t4T9pECF4AT28tprmll2WotaZqPgxJg=="
 }
