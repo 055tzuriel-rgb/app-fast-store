@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796609975,
-  "updated_at": "2026-12-07T02:19:35Z",
+  "version": 1796658491,
+  "updated_at": "2026-12-07T15:48:11Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -190,6 +190,7 @@
     "anoteleia.sc",
     "aogonek.sc",
     "aomedia.org",
+    "apipin.payboxapp.com",
     "appareil.eg",
     "apple.com",
     "approxequal.tf",
@@ -254,6 +255,7 @@
     "braceright.tf",
     "bracketleft.tf",
     "bracketright.tf",
+    "branch.payboxapp.com",
     "breveacute.lc",
     "brevecombcy.sc",
     "brevegrave.lc",
@@ -1280,6 +1282,7 @@
         "android.com",
         "aogonek.sc",
         "aomedia.org",
+        "apipin.payboxapp.com",
         "appareil.eg",
         "apple.com",
         "aring.sc",
@@ -1288,6 +1291,7 @@
         "b.sc",
         "backslash.sc",
         "bar.sc",
+        "branch.payboxapp.com",
         "busnearby.co.il",
         "c.sc",
         "cacute.sc",
@@ -1630,6 +1634,8 @@
         "zetetic.net"
       ],
       "allow_only": [
+        "apipin.payboxapp.com",
+        "branch.payboxapp.com",
         "res.cloudinary.com"
       ],
       "block": [
@@ -2015,6 +2021,8 @@
         "zetetic.net"
       ],
       "manual": [
+        "apipin.payboxapp.com",
+        "branch.payboxapp.com",
         "payboxapp.com"
       ],
       "scanned_version": "5.8.3",
@@ -4719,7 +4727,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "cQJkVrY189AnxrzuMT6+H6ezBfRbUqb7ew10ivcII9fsfhbRArq6lXLwkOv1M5L7Cm/C9b8mQJdMdEJfg9A87Q==",
-  "sig2": "6s4/S1+JEffveoMu5/0sM+4L5Xc9EZ0cjLjXtLZHEhEACwQoqtfMJT99VptEB7D2Xe5iyKVuXvOFm2eVPEmI0w==",
-  "sig_u": "OjrKLjEHbzu8pf3NhnSWUmMTd2MGBWv9X+dhkMxM1al7K1RZ+J8Qh40t4T9pECF4AT28tprmll2WotaZqPgxJg=="
+  "sig": "greirtDBlacVcPJczUrz/cIikL8vMh2ZOOTeZhUYROCiNy/lk9+B4Z5n4rAxCbxjkodDF3Jzsp9nL1eiu6WNIQ==",
+  "sig2": "sLXZCqt+EcEADNrgPcf8vtYJXdWpQslf1V2vKOuYGWn27+9irMO4setXu/GejNRDFh8Sp6iuEqcgTc7weNEoVA==",
+  "sig_u": "5cuXYVjPcR0XADvp0p+jIepXzUvHDUWmXO8T5iDWDBJwmrlNbDVhd+z5VUFb2ecxdIq3X0Yp/Cwq/vZKghf0gA=="
 }
