@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "version": 1796600569,
-  "updated_at": "2026-12-06T23:42:49Z",
-  "updated_by": "admin",
+  "version": 1796601826,
+  "updated_at": "2026-12-07T00:03:46Z",
+  "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
     "com.payboxapp",
@@ -4558,52 +4558,14 @@
       ],
       "manual": [],
       "scanned_version": "6.20",
-      "updated_at": "2026-12-06T23:35:54Z"
+      "updated_at": "2026-12-07T00:03:44Z"
     }
   },
   "blur": {},
   "screens": {
     "com.bnhp.payments.paymentsapp": [
       {
-        "id": "1709d0e6",
-        "activity": "com.payments.bitapp.base.activity.MainActivity",
-        "match": {
-          "ids": [],
-          "texts": [
-            "איך אפשר לעזור?",
-            "ימים א׳-ה׳",
-            "09:00 עד 17:00"
-          ]
-        },
-        "action": "block",
-        "label": "MainActivity"
-      },
-      {
-        "id": "2f47f9e9",
-        "activity": "com.payments.bitapp.base.activity.MainActivity",
-        "match": {
-          "ids": [],
-          "texts": [
-            "הצהרת נגישות"
-          ]
-        },
-        "action": "block_tap",
-        "label": "הצהרת נגישות"
-      },
-      {
-        "id": "7a87a61c",
-        "activity": "com.payments.bitapp.base.activity.MainActivity",
-        "match": {
-          "ids": [],
-          "texts": [
-            "מידע ותמיכה"
-          ]
-        },
-        "action": "block_tap",
-        "label": "מידע ותמיכה"
-      },
-      {
-        "id": "2a837fa6",
+        "id": "e86b9f00",
         "activity": "com.payments.bitapp.base.activity.MainActivity",
         "match": {
           "ids": [],
@@ -4613,18 +4575,6 @@
         },
         "action": "block_tap",
         "label": "יצירת קשר"
-      },
-      {
-        "id": "9412e4be",
-        "activity": "com.payments.bitapp.base.activity.MainActivity",
-        "match": {
-          "ids": [],
-          "texts": [
-            "פנייה לתמיכה עם bot"
-          ]
-        },
-        "action": "block_tap",
-        "label": "פנייה לתמיכה עם bot"
       }
     ],
     "com.payboxapp": [
@@ -4745,7 +4695,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "DduWXp4aYWpAoOZzR1ceCSc/GDNTExhe88Pg6wTYncczWFv09FjXZc2ZkSuKBVjROLAtnhSinJ49485yft9eOw==",
-  "sig2": "k5KIbXfu2dI9VlkpUgGCG2J2b3VLB6QkashgYBSWho76x0bk7sLitC+ZVaHuAXUG1bO20K0AJPUwM4tBpKIc0g==",
-  "sig_u": "2Yze9t3x7dNxE2GzZJiqJFXagsvrZLMh5hkhiXVEWd79oPBavAM6ca/yWt7psuEeVhsiAchs8BXZybJFplHQpw=="
+  "sig": "+d49GfFf5xB8gUs+T3NfDlhvGsC0OQH7p23HQZu4xpzTmYDJbTYX9ee9ck+aexZ/TI7Z5qJlexhjhRxpjsaHkg==",
+  "sig2": "TpdofbSiknH8qC9GacL21bYdGK+zUdUYTMuYKl9cPe9CvUOoU/LR0fGqJ9Y6e2vRzXTeYXYN8MujNfPfmPYzWg==",
+  "sig_u": "PlsmnQuqlR+x+2giSUIkb3U/8gyirS2nNDYt3yiSizaewhmRE/WMsjMiHPV3rCxJqWY4GQLFhM3v/6k5nLtazQ=="
 }
