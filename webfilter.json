@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796601996,
-  "updated_at": "2026-12-07T00:06:36Z",
+  "version": 1796609951,
+  "updated_at": "2026-12-07T02:19:11Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -4673,6 +4673,18 @@
         },
         "action": "block_tap",
         "label": "תכנון נסיעה"
+      },
+      {
+        "id": "59e005cd",
+        "activity": "com.waze.MainActivity",
+        "match": {
+          "ids": [],
+          "texts": [
+            "אודות"
+          ]
+        },
+        "action": "block_tap",
+        "label": "אודות"
       }
     ]
   },
@@ -4707,7 +4719,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "FAreUKIhZO2v14oAclCvF72LIy3CrQdoTeh3HH2SAFuLtCZXhjY2zDNglbscaFo3PCF+ArW1UeYHtkv8bQOcew==",
-  "sig2": "6DgSqjZb4gCKS/SpBcALgaDkSMbzU+Kw8uCJ2i1il8e2NvSXnX4LZxPhY9KBQiJDhohVVZXZVtTFaQ4lA+wGTg==",
-  "sig_u": "DDU03Op5VXIE/HlLk7IIyiSvwNz8NxrIRybLXxrSCGJNY9iSVQLufGAmjgJYLdv3VqxhPrMQ4nu5KRvqWJjnTA=="
+  "sig": "M1V9AkAyYhSysQRGsoAiLHJr6/Heg/SUpkRbUgeN0jkEzxufka1NjKDsZWryS1hz7dFC5VFHG4T8DW26bKDS7g==",
+  "sig2": "1CitlWy9f5cdMka/ZZAFbalTaLAdoZEYDG+AYruZxUtvCpV7Pc340WWJIGOdfOz0hVk/6Ip7Qw+Sto58lj7gDQ==",
+  "sig_u": "/NObuyJaDo+Bv44KJpjMEnw3+Rhpz92xLArDAmO631Nj5pIe8fH3Ua4W/MB1ZzC2I9vMdC29G4nAGfkqaAnIfA=="
 }
