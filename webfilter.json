@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796660766,
-  "updated_at": "2026-12-07T16:26:06Z",
+  "version": 1796660778,
+  "updated_at": "2026-12-07T16:26:18Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -2428,7 +2428,7 @@
         "zetetic.net"
       ],
       "scanned_version": "5.8.3",
-      "updated_at": "2026-12-07T16:26:03Z"
+      "updated_at": "2026-12-07T16:26:16Z"
     },
     "com.google.android.apps.maps": {
       "label": "מפות",
@@ -5129,7 +5129,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "gARh2xv5EzoxLn2mMocGqFcXe6mxl+QyGBap8rNB8HAU1AwdZBJrffuNNzIiSrCVzXKGfbubu4yOVWzH8s282g==",
-  "sig2": "eUPD23b2HlKHXb0ov4OyTd4Er3q9hhr11nBz2L9lEFMExm/wBxnYkJfMvPlTuuis1fpc6M9U5oJhzzp1p7d/lg==",
-  "sig_u": "zE7+BGJHpHV4Z+6R8edbUAjhZ154/L9EZuUpsnWlrdqONm9UDXxQEITCUp/So8V6wCsJD2gtBk+arHpDxupLfA=="
+  "sig": "wPRRyzdYgMGwgtdr+pwuF+jOvDBp7UKWtF8RoXDVr5tzM7ZNGh1FkCWumgMIHgR8NeJvZNbnUecibQUuG1LYdg==",
+  "sig2": "nZMkvCSwM9TG4+Gf+hxnS7w4wFLLHD6Ow0s/rCEE5LajJLTeZ1xvwhRKyS5aD5buGiEqimH7JKcalp490eUz6w==",
+  "sig_u": "tomzLDVhzesRObF+on4tw5wsf3GNRCE/bQagFM6K7S09VggK+pNwMln6SYHw5EXeiHWKpyKn5yJY2GpzsQ43gA=="
 }
