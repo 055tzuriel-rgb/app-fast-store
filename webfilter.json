@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796660864,
-  "updated_at": "2026-12-07T16:27:44Z",
+  "version": 1796660944,
+  "updated_at": "2026-12-07T16:29:04Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -2429,7 +2429,7 @@
         "zetetic.net"
       ],
       "scanned_version": "5.8.3",
-      "updated_at": "2026-12-07T16:27:41Z"
+      "updated_at": "2026-12-07T16:29:01Z"
     },
     "com.google.android.apps.maps": {
       "label": "מפות",
@@ -5030,6 +5030,21 @@
         },
         "action": "block",
         "label": "WebActivity"
+      },
+      {
+        "id": "61534259",
+        "activity": "com.cobox.core.ui.settings.AboutActivity",
+        "match": {
+          "ids": [
+            "about_website"
+          ],
+          "texts": [
+            "https://payboxapp.com/",
+            "https://payboxapp.com/ קישור"
+          ]
+        },
+        "action": "block_tap",
+        "label": "https://payboxapp.com/"
       }
     ],
     "com.tranzmate": [
@@ -5130,7 +5145,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "17Mp3j6L2fCHwgFIC4WpBd+5Tj8Q6qdt9mW37j2+ENHhcKQlSp5UkCPgCNwedXbn5jzZ5/9w/4FT5Qa8Wc0QUQ==",
-  "sig2": "VO1isvuFMZ+CgYZYlKV3/Kf30YNuChgCpz1gxzWh3QZGAdopeGakpneauT8AeO4rTHJPEPepTedVB9V/ioRYvg==",
-  "sig_u": "HIBW1cop3EFyi0KJDIXKwpx6EfQG2aWr+09L0ZO46VT4fY19gigPjUeF8rSpoiSeJXncbASTTTKVPBVHv43tDA=="
+  "sig": "Z9f2kG5MWP2BkKlewUlFePzTgO8G0YyDb+TX1M7K8NMmB/KiKrg5FHUO89/80VjuESQ+vzyg+brk1wrVwncMXA==",
+  "sig2": "KLMtBOUVwot+BXxr1Y0phvM5ilokw0+7i7hE4iChLloXqR48F9Z7DLjCLZdq0Ie5hgq8Tv3WfHGwTNFEqFSSWg==",
+  "sig_u": "yHiozKbWqUUPlLS+im3E8v6UUtfRzm152I6yCF7P+pmVRvTBIN8VNQqFIdKIFafxpW+63JNC36ZKV2l+oavBTA=="
 }
