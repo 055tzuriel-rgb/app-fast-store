@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796659001,
-  "updated_at": "2026-12-07T15:56:41Z",
+  "version": 1796660700,
+  "updated_at": "2026-12-07T16:25:00Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -260,6 +260,7 @@
     "bracketleft.tf",
     "bracketright.tf",
     "branch.io",
+    "branch.payboxapp.com",
     "braze.com",
     "braze.eu",
     "breveacute.lc",
@@ -1307,6 +1308,7 @@
         "bar.sc",
         "bf68793wey.bf.dynatrace.com",
         "branch.io",
+        "branch.payboxapp.com",
         "braze.com",
         "braze.eu",
         "busnearby.co.il",
@@ -1662,6 +1664,7 @@
         "appsflyersdk.com",
         "bf68793wey.bf.dynatrace.com",
         "branch.io",
+        "branch.payboxapp.com",
         "braze.com",
         "braze.eu",
         "crashlytics.com",
@@ -2049,6 +2052,7 @@
         "appsflyersdk.com",
         "bf68793wey.bf.dynatrace.com",
         "branch.io",
+        "branch.payboxapp.com",
         "braze.com",
         "braze.eu",
         "crashlytics.com",
@@ -4760,7 +4764,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "29ghtZvitu0Qt3jS1vOssfLoM1FN+CMMDk62xJnoBB4hfW8oXYiHjIudVUYQlGmARsrUQO9kUij6s8OiXTXSfA==",
-  "sig2": "jBmpCgZKPv0GOaGT8XA/FXoqLqsYkndfQkZThXJl+GKTVQ22Dxvpqq9yaZZZaPSNZTIOAa9w0lTAnPvmasTx7w==",
-  "sig_u": "HUYQcpQQBLYD6PcP43g6JM23z2jAujDxzXsBKjhQLTUz5OQR+Zn5QjyhrLorvzXjvc/dFYa0FVVInNnF0ag7YQ=="
+  "sig": "oQTOw5N3iseuSfxP3Lochs9bnzCitKafn/9K7RyGZmt1LghhLKZAcJXfguw/viv8DIGGyhNbRtZ6Q7Z7WiZ0Mw==",
+  "sig2": "kh9xIthJC6wCS0OUeiL72yVkVHYgM7TcywGhVd91FkbvCoVP7IPNC4g+EqHALavj4hYlwN0oPWRhlHUCEKLpQA==",
+  "sig_u": "nSExrlGWyV2MeOm7HFymj5NyfCINRylcYLNbsfWQooOso5LizgKqeRZa0uAZN31iplx09M+iurm61VQySozA/w=="
 }
