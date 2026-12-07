@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796660778,
-  "updated_at": "2026-12-07T16:26:18Z",
+  "version": 1796660864,
+  "updated_at": "2026-12-07T16:27:44Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -894,6 +894,7 @@
     "parenright.sc",
     "parenright.tf",
     "partialdiff.tf",
+    "payboxapp.com",
     "payplus.co.il",
     "pbme.co",
     "pbme.com",
@@ -1504,6 +1505,7 @@
         "p.sc",
         "parenleft.sc",
         "parenright.sc",
+        "payboxapp.com",
         "payplus.co.il",
         "pbme.co",
         "pbme.com",
@@ -1887,6 +1889,7 @@
         "p.sc",
         "parenleft.sc",
         "parenright.sc",
+        "payboxapp.com",
         "payplus.co.il",
         "pbme.co",
         "pbme.com",
@@ -2040,9 +2043,7 @@
         "zeta-buckeye-574.appspot.com",
         "zetetic.net"
       ],
-      "block": [
-        "payboxapp.com"
-      ],
+      "block": [],
       "doubt": [],
       "manual": [
         "0.pn",
@@ -2428,7 +2429,7 @@
         "zetetic.net"
       ],
       "scanned_version": "5.8.3",
-      "updated_at": "2026-12-07T16:26:16Z"
+      "updated_at": "2026-12-07T16:27:41Z"
     },
     "com.google.android.apps.maps": {
       "label": "מפות",
@@ -5129,7 +5130,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "wPRRyzdYgMGwgtdr+pwuF+jOvDBp7UKWtF8RoXDVr5tzM7ZNGh1FkCWumgMIHgR8NeJvZNbnUecibQUuG1LYdg==",
-  "sig2": "nZMkvCSwM9TG4+Gf+hxnS7w4wFLLHD6Ow0s/rCEE5LajJLTeZ1xvwhRKyS5aD5buGiEqimH7JKcalp490eUz6w==",
-  "sig_u": "tomzLDVhzesRObF+on4tw5wsf3GNRCE/bQagFM6K7S09VggK+pNwMln6SYHw5EXeiHWKpyKn5yJY2GpzsQ43gA=="
+  "sig": "17Mp3j6L2fCHwgFIC4WpBd+5Tj8Q6qdt9mW37j2+ENHhcKQlSp5UkCPgCNwedXbn5jzZ5/9w/4FT5Qa8Wc0QUQ==",
+  "sig2": "VO1isvuFMZ+CgYZYlKV3/Kf30YNuChgCpz1gxzWh3QZGAdopeGakpneauT8AeO4rTHJPEPepTedVB9V/ioRYvg==",
+  "sig_u": "HIBW1cop3EFyi0KJDIXKwpx6EfQG2aWr+09L0ZO46VT4fY19gigPjUeF8rSpoiSeJXncbASTTTKVPBVHv43tDA=="
 }
