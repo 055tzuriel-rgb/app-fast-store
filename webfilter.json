@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796658994,
-  "updated_at": "2026-12-07T15:56:34Z",
+  "version": 1796659001,
+  "updated_at": "2026-12-07T15:56:41Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -243,6 +243,7 @@
     "bankhapoalim.co.il",
     "bar.sc",
     "beta.sc",
+    "bf68793wey.bf.dynatrace.com",
     "bh-speechs3proto2-pa.sandbox.googleapis.com",
     "bidmachine.io",
     "bit.ly",
@@ -892,7 +893,6 @@
     "parenright.sc",
     "parenright.tf",
     "partialdiff.tf",
-    "payboxapp.com",
     "payplus.co.il",
     "pbme.co",
     "pbme.com",
@@ -1305,6 +1305,7 @@
         "b.sc",
         "backslash.sc",
         "bar.sc",
+        "bf68793wey.bf.dynatrace.com",
         "branch.io",
         "braze.com",
         "braze.eu",
@@ -1501,7 +1502,6 @@
         "p.sc",
         "parenleft.sc",
         "parenright.sc",
-        "payboxapp.com",
         "payplus.co.il",
         "pbme.co",
         "pbme.com",
@@ -1660,6 +1660,7 @@
         "app-measurement.com",
         "appsflyer.com",
         "appsflyersdk.com",
+        "bf68793wey.bf.dynatrace.com",
         "branch.io",
         "braze.com",
         "braze.eu",
@@ -1667,11 +1668,12 @@
         "google-analytics.com",
         "mixpanel.com",
         "onelink.me",
-        "payboxapp.com",
         "res.cloudinary.com",
         "whatsapp.com"
       ],
-      "block": [],
+      "block": [
+        "payboxapp.com"
+      ],
       "doubt": [
         "0.pn",
         "8.ng",
@@ -2045,6 +2047,7 @@
         "app-measurement.com",
         "appsflyer.com",
         "appsflyersdk.com",
+        "bf68793wey.bf.dynatrace.com",
         "branch.io",
         "braze.com",
         "braze.eu",
@@ -2056,7 +2059,7 @@
         "whatsapp.com"
       ],
       "scanned_version": "5.8.3",
-      "updated_at": "2026-12-07T15:53:55Z"
+      "updated_at": "2026-12-07T15:56:40Z"
     },
     "com.google.android.apps.maps": {
       "label": "מפות",
@@ -4757,7 +4760,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "hurPnM3HMpROb78G9/PFh8LRzKgqXkTRZZCiuFNra4R8UthSZsYz0SMiFaCV90s+Ww90AHYC3SytEiE5uPXWYg==",
-  "sig2": "jPkX/8h3NBQ9EX4n9ZEcxyWO8TTroi21EFp8Bbeqfc+8mrrH42MuzHwLtnNWl+0WhyWHFjMObNI7lBmbV61ZAw==",
-  "sig_u": "SLkHEfIErOGUMpg67liW40Y7hnhffoNb6k6kgqjtx/Vd/k+hUuPu6c8Og//rOwnn+yHDu7tY/1f0Wu0GQA1WUA=="
+  "sig": "29ghtZvitu0Qt3jS1vOssfLoM1FN+CMMDk62xJnoBB4hfW8oXYiHjIudVUYQlGmARsrUQO9kUij6s8OiXTXSfA==",
+  "sig2": "jBmpCgZKPv0GOaGT8XA/FXoqLqsYkndfQkZThXJl+GKTVQ22Dxvpqq9yaZZZaPSNZTIOAa9w0lTAnPvmasTx7w==",
+  "sig_u": "HUYQcpQQBLYD6PcP43g6JM23z2jAujDxzXsBKjhQLTUz5OQR+Zn5QjyhrLorvzXjvc/dFYa0FVVInNnF0ag7YQ=="
 }
