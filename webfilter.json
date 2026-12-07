@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796658731,
-  "updated_at": "2026-12-07T15:52:11Z",
+  "version": 1796658836,
+  "updated_at": "2026-12-07T15:53:56Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -892,6 +892,7 @@
     "parenright.sc",
     "parenright.tf",
     "partialdiff.tf",
+    "payboxapp.com",
     "payplus.co.il",
     "pbme.co",
     "pbme.com",
@@ -1269,7 +1270,7 @@
   },
   "rules": {
     "com.payboxapp": {
-      "label": "פייבוקס",
+      "label": "PayBox",
       "catalog_id": "app_1791193648611",
       "strict": false,
       "allow": [
@@ -1500,6 +1501,7 @@
         "p.sc",
         "parenleft.sc",
         "parenright.sc",
+        "payboxapp.com",
         "payplus.co.il",
         "pbme.co",
         "pbme.com",
@@ -1665,12 +1667,11 @@
         "google-analytics.com",
         "mixpanel.com",
         "onelink.me",
+        "payboxapp.com",
         "res.cloudinary.com",
         "whatsapp.com"
       ],
-      "block": [
-        "payboxapp.com"
-      ],
+      "block": [],
       "doubt": [
         "0.pn",
         "8.ng",
@@ -2055,7 +2056,7 @@
         "whatsapp.com"
       ],
       "scanned_version": "5.8.3",
-      "updated_at": "2026-12-07T15:52:10Z"
+      "updated_at": "2026-12-07T15:53:55Z"
     },
     "com.google.android.apps.maps": {
       "label": "מפות",
@@ -4756,7 +4757,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "cOOfbcuKcoTM/4tFC//BiloFAkxqcqa5/q/zJ20m+Wd/XYM7drUK1ZnrJoRRmdQ11PIf213w4th2PmuFMlGiJA==",
-  "sig2": "dGRHRSf5MioijgU/NmyaXB2DeNb0gWSth7VLZ9cN9swPt7g9BWN5FADaetXMDfuptOeeijS5WmeIYbP5zZt+2A==",
-  "sig_u": "Qc/XJcAMvhw4o3TxFnE19/ORxtk/3YUzfVCe6gLt/Q0yykd3huX4fI9LFx0n/vAM4kgQnu8PdEbul4uCAaZoeQ=="
+  "sig": "lzWZlPbsBzL/xB74LA+U1OmNwOkAVupLmqbNjbAzh6w5QYNlDqdMc5VT8QFqR5yQrY9Jgf21xTVIDri0qjO5tA==",
+  "sig2": "Z+prYPdPfeaJeF1QWsWzzfzJhkJZc0vlsdU7Dsv6cMTO0GU3dwPEVtO/47RWHpSRVKCH8cHAW4M5ULIt3W/2kg==",
+  "sig_u": "XDo+SuSMizfIuGvS6SC8I3BxLybUGH58YpYG/oFk8v2nkHi67ZlZ+o/TI6aG4+hMFJd8eFR+QlsXi9F9czZ0SQ=="
 }
