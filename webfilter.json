@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796660714,
-  "updated_at": "2026-12-07T16:25:14Z",
+  "version": 1796660731,
+  "updated_at": "2026-12-07T16:25:31Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -2063,7 +2063,7 @@
         "whatsapp.com"
       ],
       "scanned_version": "5.8.3",
-      "updated_at": "2026-12-07T15:56:40Z"
+      "updated_at": "2026-12-07T16:25:28Z"
     },
     "com.google.android.apps.maps": {
       "label": "מפות",
@@ -4764,7 +4764,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "LecfKHM83JJ6sQ20BlwZA0r90P91JKgsoC1zjRW0EZiJwh9kkK2VFk/HSxEGkcifDq6lHNmoVBERNeUwiP50WA==",
-  "sig2": "7AfK6xgfO467fM200vL9035k0Cvu1Q50SfqT1IQ5AopxElrho9dleoQ5ECk4vgmaI0Bz2OgT92ikMSGWgwGUGw==",
-  "sig_u": "H6d7PwGewRrvVlnh8zcGud2bwnKxXoHeiaS6lzXuTPgKcRNzibUwilWPyZi47tvF7VojfYbdHhMi2cPuhRoK7w=="
+  "sig": "sOFEjFN9RGCy4gfbAqA2bb0g6awJyO3gp9iu0HwNNlXewUwHQwa6xT6scoRLyRrK8iV6Kv/OYCz9hivYOz8JJQ==",
+  "sig2": "KiKGOOOlTFHyaHYvcevECuKVIjmNLiEkPRp2MWtfaTranp4IwXeMKjJNjOb1HDMkATPy+hqY9Muu4ibI4xc2kA==",
+  "sig_u": "Vvb8+rRUfU6EnsmV2h8byue48krSRFbXvgnwGNVepe9Z5rCWYRJP4B/drZVSth6NrQpwOKw0wNW0JIvQ4fBgVQ=="
 }
