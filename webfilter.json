@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796750552,
-  "updated_at": "2026-12-08T17:22:32Z",
+  "version": 1796765385,
+  "updated_at": "2026-12-08T21:29:45Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -3403,6 +3403,7 @@
         "googleusercontent.com",
         "googlevideo.com",
         "instantmessaging-pa.googleapis.com",
+        "mobilemaps-pa-gz.googleapis.com",
         "moshe.mihaeli",
         "spotify.com"
       ],
@@ -3774,7 +3775,6 @@
         "mapsfe-grpc.sandbox.googleapis.com",
         "mapsphotoupload.googleapis.com",
         "minus.tf",
-        "mobilemaps-pa-gz.googleapis.com",
         "mobilemaps-pa.googleapis.com",
         "mobilemaps.googleapis.com",
         "modp.com",
@@ -4061,6 +4061,7 @@
         "gz0.googleusercontent.com",
         "instantmessaging-pa.googleapis.com",
         "lh3.googleusercontent.com",
+        "mobilemaps-pa-gz.googleapis.com",
         "moshe.mihaeli",
         "rr1---sn-ajua89-5x.googlevideo.com",
         "rr1---sn-u1ua85-5b.googlevideo.com",
@@ -5010,7 +5011,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "K5w8xw6sJ+zUZhpTLcL7fJiJMQ9wH4bwOyKXsrIkaQNrHB0zvcAXDFJeICz9/qxUszj0kZXUZtp1Tc7e4OGHEw==",
-  "sig2": "ClYViorezp0MpVFRogenqhDRdla50i0aN7AwD2iM32jf0vkjeAZMxJqr7TB0f+5bw0d4TGQ5nr5UHOBA6ON9ig==",
-  "sig_u": "/mMMvhE+UWMpi/FphtkXJLMAgzp2Lu7KIG+POoqgSiAWMz54o4WJzLPEzWrdFvw8nmg97SfEYsoI7RPd4mdteQ=="
+  "sig": "kFye5WXOtm3iQXx+EiIUFsKnwX95DdQkIuB7Oaa17d4HaivTkRYC9aiVxApc1BEP4UDYktHnQ9IBVTY7SmRhtw==",
+  "sig2": "5/9M5NtdV+3mUYA6+s5DiGwu14K8fA4pu7AuDUcp6TW9Li13EbEYEiyBA6ou+FHFASYWO/4kR6iAb7U4cuOcng==",
+  "sig_u": "J+LR8BkRH75AL/CeKVLEoO61WOGUbt5/VxiHxOGmwcjRXbOq26Dx5AkZwrGlF4QKmBMM5P/TJTtt+96W3XhCPA=="
 }
