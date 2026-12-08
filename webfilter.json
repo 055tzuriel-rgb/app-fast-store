@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796765418,
-  "updated_at": "2026-12-08T21:30:18Z",
+  "version": 1796765461,
+  "updated_at": "2026-12-08T21:31:01Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -5011,7 +5011,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "70D2vhp+7f3cIPM6niK/ET0RvnMWL4bnNn47+ASlZCSEYXn//WEpGbB8HvcBWOQnmhMe3itPLfUIh65skBndvQ==",
-  "sig2": "JDs+zRGuYJeuNwjk7HW2b0kJUO6lCCOE63GiyCYFaf92xKwk50GV2iNfqTA83lBectXs437JiCsw3RLA399b1Q==",
-  "sig_u": "rX7XgJ7OttHeE/bbQ5BMtJZVWVV2WJtIpYl9Sq+7HKsyo2aCjc+bOz1Gy/cAAUdJuL7vtZFnbebMC/D4RW4gRA=="
+  "sig": "1S8CA/qWyW2JxVrpw0wIX2jbfdZC2/96Rj/nHpcSI2tFsHo3ivVHVkyRys5t2sSsCn69cNyCXC/aNuqHJY4qGw==",
+  "sig2": "E3VaGt0wkpFE+3frKqx6x22fOwSGZkl4/5m7BmfHDdd7BHT0+mxo6N6C5yrvVCR1ZcYVVeoP/wpBZXGjf2ba9g==",
+  "sig_u": "O2bEnlMsZWGIpnXD2fDb8KPTPhjAchHhNnl2B7svKAeBjECGzJ8UcYdOncTSoekVUhCNi8PpfpxMCWpJHTBBGA=="
 }
