@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796765526,
-  "updated_at": "2026-12-08T21:32:06Z",
+  "version": 1796765539,
+  "updated_at": "2026-12-08T21:32:19Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -4097,7 +4097,7 @@
         "www.gstatic.com"
       ],
       "scanned_version": "26.34.04.965633971",
-      "updated_at": "2026-12-08T21:32:03Z"
+      "updated_at": "2026-12-08T21:32:17Z"
     },
     "com.tranzmate": {
       "label": "מוביט",
@@ -5033,7 +5033,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "moprlCPiFjpOoySSA5J/zbcmCESweq0r8NHVdxsfUgBAeGoAa6AXUfUO8BwmstwWGHCRe4X/JuVk7MO9cJ2QiQ==",
-  "sig2": "vUsrOZ/ZK78uCiv5Ce2mhJHmD4HSoCxzVGH31LOJbB/Jn+CyVcpxYcYcgZTYAdAG/3honN1Eo4LN/VQlHlk9OQ==",
-  "sig_u": "WkTWtli9BaO96xPP0s7AobZ58oYb36SXj0i1LeplQBjuxJkGaCL8ZneCQTGBk+Gz41i1IxauX+kFcXiUehCArw=="
+  "sig": "q/7kEGlOxmd7ZJdJLlNC7sXf4No1fYDJdsI+yWPS11AQTFUVj5z4wN+yzboWsL/PHN8sf2vHP6xCjgAMsX/bjA==",
+  "sig2": "a84zNQuLaPTYxRaSiIoYA1G76TeIAB7V8W6NXaMEWjbjdYtbW1e/5RjtkqLEdRjBIH9eJOrBktfHmTz9KbLavA==",
+  "sig_u": "RMKSjVSvsITYASJjzVaonDL0klKOuH8fSfL5peguhlddGb/CtdYnmiU6QFILAHkr7w2iqw+RjyEk9R9yzv4zDQ=="
 }
