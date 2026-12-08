@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796765461,
-  "updated_at": "2026-12-08T21:31:01Z",
+  "version": 1796765526,
+  "updated_at": "2026-12-08T21:32:06Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -681,6 +681,7 @@
     "gvt1-cn.com",
     "gvt1.com",
     "gwstest-s3-dog-pri-dev-speechs3proto2-pa.sandbox.googleapis.com",
+    "gz0.googleusercontent.com",
     "h.jo",
     "h.sc",
     "h.vc",
@@ -778,6 +779,7 @@
     "leptonica.com",
     "less.tf",
     "lessequal.tf",
+    "lh3.googleusercontent.com",
     "lira.tf",
     "llvm.org",
     "loc.cl",
@@ -939,6 +941,13 @@
     "riseup.co.il",
     "rmi.mr",
     "rn.eg",
+    "rr1---sn-ajua89-5x.googlevideo.com",
+    "rr1---sn-u1ua85-5b.googlevideo.com",
+    "rr3---sn-u1ua85-5b.googlevideo.com",
+    "rr4---sn-ajua89-5x.googlevideo.com",
+    "rr4---sn-u1ua85-5b.googlevideo.com",
+    "rr4---sn-u1ua85-5i.googlevideo.com",
+    "rr5---sn-u1ua85-5i.googlevideo.com",
     "rum.sn",
     "rum.us",
     "s.au",
@@ -1179,6 +1188,7 @@
     "whatsapp.com",
     "wireless-village.org",
     "www.gob.mx",
+    "www.google.com",
     "www.googleapis.com",
     "www.gstatic.com",
     "x.gg",
@@ -2386,7 +2396,7 @@
       "updated_at": "2026-12-07T16:29:01Z"
     },
     "com.google.android.apps.maps": {
-      "label": "Maps",
+      "label": "גוגל מפות",
       "catalog_id": "app_1787827301611",
       "strict": false,
       "allow": [
@@ -2643,6 +2653,7 @@
         "five.tf",
         "florin.tf",
         "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "footprints-pa.googleapis.com",
         "footprints-pa.mtls.googleapis.com",
         "four.sc",
@@ -2859,6 +2870,7 @@
         "greater.tf",
         "greaterequal.tf",
         "gwstest-s3-dog-pri-dev-speechs3proto2-pa.sandbox.googleapis.com",
+        "gz0.googleusercontent.com",
         "h.sc",
         "h.xyz",
         "h.zw",
@@ -2918,6 +2930,7 @@
         "ldot.sc",
         "less.tf",
         "lessequal.tf",
+        "lh3.googleusercontent.com",
         "lira.tf",
         "llvm.org",
         "loc.cl",
@@ -3003,6 +3016,13 @@
         "rg-speechs3proto2-pa.sandbox.googleapis.com",
         "rho.sc",
         "rmi.mr",
+        "rr1---sn-ajua89-5x.googlevideo.com",
+        "rr1---sn-u1ua85-5b.googlevideo.com",
+        "rr3---sn-u1ua85-5b.googlevideo.com",
+        "rr4---sn-ajua89-5x.googlevideo.com",
+        "rr4---sn-u1ua85-5b.googlevideo.com",
+        "rr4---sn-u1ua85-5i.googlevideo.com",
+        "rr5---sn-u1ua85-5i.googlevideo.com",
         "s.corp.googleapis.com",
         "s.googleapis.com",
         "s.sandbox.googleapis.com",
@@ -3184,7 +3204,9 @@
         "wd-speechs3proto2-pa.sandbox.googleapis.com",
         "wdieresis.sc",
         "wgrave.sc",
+        "www.google.com",
         "www.googleapis.com",
+        "www.gstatic.com",
         "x.sc",
         "xi.sc",
         "xml.org",
@@ -3210,6 +3232,7 @@
       ],
       "allow_only": [
         "exoplayer.dev",
+        "fonts.gstatic.com",
         "g.co",
         "geller-pa.googleapis.com",
         "goo.gl",
@@ -3402,21 +3425,11 @@
         "googlesyndication.com",
         "googleusercontent.com",
         "googlevideo.com",
+        "gz0.googleusercontent.com",
         "instantmessaging-pa.googleapis.com",
+        "lh3.googleusercontent.com",
         "mobilemaps-pa-gz.googleapis.com",
         "moshe.mihaeli",
-        "spotify.com"
-      ],
-      "block": [
-        "csi.gstatic.com",
-        "encrypted-tbn0.gstatic.com",
-        "fonts.gstatic.com",
-        "googleapis.com",
-        "gstatic.com",
-        "gz.gstatic.com",
-        "gz0.googleusercontent.com",
-        "lh3.googleusercontent.com",
-        "maps.gstatic.com",
         "rr1---sn-ajua89-5x.googlevideo.com",
         "rr1---sn-u1ua85-5b.googlevideo.com",
         "rr3---sn-u1ua85-5b.googlevideo.com",
@@ -3424,10 +3437,19 @@
         "rr4---sn-u1ua85-5b.googlevideo.com",
         "rr4---sn-u1ua85-5i.googlevideo.com",
         "rr5---sn-u1ua85-5i.googlevideo.com",
-        "ssl.gstatic.com",
-        "storage.googleapis.com",
+        "spotify.com",
         "www.google.com",
         "www.gstatic.com"
+      ],
+      "block": [
+        "csi.gstatic.com",
+        "encrypted-tbn0.gstatic.com",
+        "googleapis.com",
+        "gstatic.com",
+        "gz.gstatic.com",
+        "maps.gstatic.com",
+        "ssl.gstatic.com",
+        "storage.googleapis.com"
       ],
       "doubt": [
         "0h.jo",
@@ -4075,7 +4097,7 @@
         "www.gstatic.com"
       ],
       "scanned_version": "26.34.04.965633971",
-      "updated_at": "2026-12-08T17:22:22Z"
+      "updated_at": "2026-12-08T21:32:03Z"
     },
     "com.tranzmate": {
       "label": "מוביט",
@@ -5011,7 +5033,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "1S8CA/qWyW2JxVrpw0wIX2jbfdZC2/96Rj/nHpcSI2tFsHo3ivVHVkyRys5t2sSsCn69cNyCXC/aNuqHJY4qGw==",
-  "sig2": "E3VaGt0wkpFE+3frKqx6x22fOwSGZkl4/5m7BmfHDdd7BHT0+mxo6N6C5yrvVCR1ZcYVVeoP/wpBZXGjf2ba9g==",
-  "sig_u": "O2bEnlMsZWGIpnXD2fDb8KPTPhjAchHhNnl2B7svKAeBjECGzJ8UcYdOncTSoekVUhCNi8PpfpxMCWpJHTBBGA=="
+  "sig": "moprlCPiFjpOoySSA5J/zbcmCESweq0r8NHVdxsfUgBAeGoAa6AXUfUO8BwmstwWGHCRe4X/JuVk7MO9cJ2QiQ==",
+  "sig2": "vUsrOZ/ZK78uCiv5Ce2mhJHmD4HSoCxzVGH31LOJbB/Jn+CyVcpxYcYcgZTYAdAG/3honN1Eo4LN/VQlHlk9OQ==",
+  "sig_u": "WkTWtli9BaO96xPP0s7AobZ58oYb36SXj0i1LeplQBjuxJkGaCL8ZneCQTGBk+Gz41i1IxauX+kFcXiUehCArw=="
 }
