@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796730014,
-  "updated_at": "2026-12-08T11:40:14Z",
+  "version": 1796730721,
+  "updated_at": "2026-12-08T11:52:01Z",
   "updated_by": "admin",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -5125,11 +5125,16 @@
       "com.ideomobile.hapoalim": {
         "name": "בנק הפועלים - ניהול החשבון",
         "icon": "https://play-lh.googleusercontent.com/XRZlkSAPDTjrqZ4KxaTjkRBNP7QTJOId0-eM2Nox7Z8pIVm4e_dsyIHu_h9KrzKNLVeFPoqu-9v1RgDwUHFAOw=s0-br30"
+      },
+      "com.idi.youapp.five": {
+        "name": "ביטוח ישיר",
+        "icon": "https://play-lh.googleusercontent.com/ePDxBZmRLJTu8f8d-GDV_UUrsVrBEIquF18NLTxSKKCKIl68GORqDas-vPtXYUpJH1UBhHAsuoaS_xVbP01d9g=s0-br30"
       }
     },
     "play_allowed": [
       "com.bnhp.payments.paymentsapp",
-      "com.ideomobile.hapoalim"
+      "com.ideomobile.hapoalim",
+      "com.idi.youapp.five"
     ],
     "browser_sites": [],
     "adblock": true,
@@ -5145,7 +5150,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "c53TrxqYi9posU6EvNFrbQxpBliapR1m/bNz3F7Vq7ILZLL0avTO1ZUO6uepPmU4dJRxaFMowgBX6Kaqw2FJaA==",
-  "sig2": "fLlCdeQ0SArwyVJzn1aoy44SuzRlWNCPNCY23G3LJ/GtfqNH4QO0l1wEx4zTL6gayU54geDzmzKSHlyaU0q25A==",
-  "sig_u": "IhOI8wYqTk2zREC533WAn/j58XOOvQMVmlGk6VlOXBkx/mKoSHdAS6wVNGm0LZx9Xv2EYcswgJGWeYBJyqLQnw=="
+  "sig": "D+4SiKbw+0VeV4Ol/4hVjlI0wFh5ZM62DENvdgAUMrapE8ZhICIQqSo5dnYUPqEbS08EOjCQ/7spiSQT4+TNhA==",
+  "sig2": "arCNXdZBTOlYlIux5UN31L2aACg2PtXN++kjTvQ3SVpCmRs48lmdFyGzzAiJb+9NQSStlDM59FMShRtio92c0w==",
+  "sig_u": "se4qrmc0s2Kg+VegnYohgA8HskzvPmsyL1O+35f26Y3F192TSelXXPhCNnvF8QgXIPXq834zg1iWMC7w2xlpsA=="
 }
