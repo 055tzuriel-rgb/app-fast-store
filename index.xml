@@ -285,4 +285,14 @@
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796663219913.png</icon_url>
     <updated>false</updated>
   </application>
+  <application id="com.idi.youapp.five">
+    <name>ביטוח ישיר</name>
+    <package>com.idi.youapp.five</package>
+    <source>play</source>
+    <version>play</version>
+    <category>ניווט</category>
+    <description>יותר באפליקציה</description>
+    <icon_url>https://play-lh.googleusercontent.com/ePDxBZmRLJTu8f8d-GDV_UUrsVrBEIquF18NLTxSKKCKIl68GORqDas-vPtXYUpJH1UBhHAsuoaS_xVbP01d9g=s0-br30</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
