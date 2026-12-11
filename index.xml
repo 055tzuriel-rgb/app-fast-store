@@ -266,14 +266,14 @@
     <updated>false</updated>
   </application>
   <application id="app_1796558029291">
-    <name>מכבי</name>
-    <version>1.0.0</version>
-    <category>בריאות</category>
+    <name>Google Keep</name>
+    <version>1.0.1</version>
+    <category>מוצרי גוגל</category>
     <description></description>
-    <apk_url>https://base44.app/api/apps/69faefef15ee1efbb12a6fa8/files/mp/public/69faefef15ee1efbb12a6fa8/5763a5e25c4dfa69c70cbe6d341a2166_--_480_apkcube.apks</apk_url>
-    <apk_sha256>da396ef91b1232474a67b61d38f9ccbe1c3a3f77b7fc9d75a2e043dd120c9521</apk_sha256>
+    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1796558029291-1.0.1.apks</apk_url>
+    <apk_sha256>7f399adbc4dd381c4faa9f9b250f7691f123d8c504d4cf30b449944c152a3385</apk_sha256>
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796558029291.png</icon_url>
-    <updated>false</updated>
+    <updated>true</updated>
   </application>
   <application id="app_1796663219913">
     <name>סיטי כאר</name>
