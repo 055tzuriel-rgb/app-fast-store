@@ -285,4 +285,14 @@
     <icon_url>https://play-lh.googleusercontent.com/ePDxBZmRLJTu8f8d-GDV_UUrsVrBEIquF18NLTxSKKCKIl68GORqDas-vPtXYUpJH1UBhHAsuoaS_xVbP01d9g=s0-br30</icon_url>
     <updated>false</updated>
   </application>
+  <application id="app_1796976157945">
+    <name>Google Keep</name>
+    <version>1.0.0</version>
+    <category>מוצרי גוגל</category>
+    <description></description>
+    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1796976157945-1.0.0.apks</apk_url>
+    <apk_sha256>7f399adbc4dd381c4faa9f9b250f7691f123d8c504d4cf30b449944c152a3385</apk_sha256>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796976157945.png</icon_url>
+    <updated>false</updated>
+  </application>
 </store>
