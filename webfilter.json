@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": 1796765927,
-  "updated_at": "2026-12-08T21:38:47Z",
+  "version": 1797146239,
+  "updated_at": "2026-12-13T07:17:19Z",
   "updated_by": "Pixel 7a",
   "sync_url": "https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/webfilter.json",
   "apps": [
@@ -3333,7 +3333,6 @@
         "wgrave.sc",
         "www.google.com",
         "www.googleapis.com",
-        "www.gstatic.com",
         "x.sc",
         "xi.sc",
         "xml.org",
@@ -3565,8 +3564,7 @@
         "rr4---sn-u1ua85-5i.googlevideo.com",
         "rr5---sn-u1ua85-5i.googlevideo.com",
         "spotify.com",
-        "www.google.com",
-        "www.gstatic.com"
+        "www.google.com"
       ],
       "block": [
         "csi.gstatic.com",
@@ -3576,7 +3574,8 @@
         "gz.gstatic.com",
         "maps.gstatic.com",
         "ssl.gstatic.com",
-        "storage.googleapis.com"
+        "storage.googleapis.com",
+        "www.gstatic.com"
       ],
       "doubt": [
         "0h.jo",
@@ -4224,7 +4223,7 @@
         "www.gstatic.com"
       ],
       "scanned_version": "26.34.04.965633971",
-      "updated_at": "2026-12-08T21:32:17Z"
+      "updated_at": "2026-12-13T07:17:17Z"
     },
     "com.tranzmate": {
       "label": "מוביט",
@@ -5572,7 +5571,7 @@
     "com.tranzmate",
     "com.waze"
   ],
-  "sig": "Oc8Km8sU9kgQDO4Ns0cbwqpwZvLYqOEPyXxz/kAGztLIqgwMYIZ7EksbA7y4e/1F1JgJ7ujmH7FD6hE9M7zysg==",
-  "sig2": "PIbZZd906OJhhALYxZo4mxD3aQrZDzFCAppQMVOwxCVE3ACjjH2QzauPTFJ8dIHwV0zsn6Qd3QR3TS/b2GmcpA==",
-  "sig_u": "m6GaZJcvXUSNCLEfaH0RcqSrDjQW6ipaN1zmeDf8YEns6mSZQOPIR21Z15IWMIyu4BXuxCyNArdFVzHJBUczrA=="
+  "sig": "0+ZVuOFuupRZ8acdX7yR0zNNOwDPm6RFxyFlQ5bC7lTkc37K6/P3RLR02Rq2S35T/LFdprwTWv3lGFS4A9QT0g==",
+  "sig2": "RNsJbJJ10qN5q1VFnjyct4KVidX4r+NSTh1S5qnlnitzJ4lzEvbXMiRe1lYypmGIhuosgRwVKn8tA6cuo7dpsg==",
+  "sig_u": "qjJIyMcuZMO48LRtRVM1Wy6771Q2aJB0j6ddTQp4JxY6pGqa31KmG4pDTZwrHSLhoD6y4uD/WBKmzRWCfJAfvw=="
 }
