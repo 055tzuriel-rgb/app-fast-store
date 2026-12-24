@@ -310,9 +310,9 @@
     <version>1.0.0</version>
     <category>מוזיקה</category>
     <description></description>
-    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1798125903718-1.0.0.apk</apk_url>
+    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1798125903718-1.0.0-1798148744308.apk</apk_url>
     <apk_sha256>16e7c94d8768dbfe92db4edba097a5aabb095949e3cf407c901abad2a216b641</apk_sha256>
-    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1798125903718.png</icon_url>
-    <updated>false</updated>
+    <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1798125903718-1798148744308.png</icon_url>
+    <updated>true</updated>
   </application>
 </store>
