@@ -105,9 +105,10 @@
     <version>1.0.0</version>
     <category>כללי</category>
     <description>הטלפון הופך לעכבר מקלדת או אפילו שליטה בטאצ&apos; על מסך המחשב המוצג בטלפון.</description>
-    <apk_url>https://base44.app/api/apps/69faefef15ee1efbb12a6fa8/files/mp/public/69faefef15ee1efbb12a6fa8/f06420a3c_app_1792727769528-100-1792757452872.bin</apk_url>
+    <apk_url>https://base44.app/api/apps/69faefef15ee1efbb12a6fa8/files/mp/public/69faefef15ee1efbb12a6fa8/477e566b21631efb5f0838215222d65b_app_1792727769528-100-1798320629102.bin</apk_url>
+    <apk_sha256>49bb8b06a670ce0e18a8949dbd1fb4000891ad28ceb8765ee22d334d8cdb4df2</apk_sha256>
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1792727769528.png</icon_url>
-    <updated>false</updated>
+    <updated>true</updated>
   </application>
   <application id="com.google.android.apps.automotive.templates.host">
     <name>ווצאפ ביזנס</name>
