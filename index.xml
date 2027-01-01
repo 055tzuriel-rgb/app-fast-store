@@ -271,10 +271,10 @@
     <version>1.0.0</version>
     <category>ניווט</category>
     <description>רכב שיתופי</description>
-    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1796663219913-1.0.0.apks</apk_url>
-    <apk_sha256>3478e95dc1755dc3e0026af079ef5bc4856491c85b27affc4a414999450863e5</apk_sha256>
+    <apk_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/repo/app_1796663219913-1.0.0-1798796262563.apk</apk_url>
+    <apk_sha256>cc4363e988eb69b0ecb1f82baf6a9646a4b74bc2543183bfdb9e0cd418c4de1d</apk_sha256>
     <icon_url>https://raw.githubusercontent.com/055tzuriel-rgb/app-fast-store/main/icons/app_1796663219913.png</icon_url>
-    <updated>false</updated>
+    <updated>true</updated>
   </application>
   <application id="com.idi.youapp.five">
     <name>ביטוח ישיר</name>
